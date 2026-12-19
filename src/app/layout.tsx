@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
 import { Preloader } from "@/components/ui/Preloader";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { COMPANY } from "@/data/company";
 
 const syne = Syne({
@@ -141,6 +142,7 @@ export default function RootLayout({
             <Navbar />
             <main className="min-h-screen">{children}</main>
             <Footer />
+            <FloatingWhatsApp />
           </SmoothScrollProvider>
         </LanguageProvider>
       </body>
