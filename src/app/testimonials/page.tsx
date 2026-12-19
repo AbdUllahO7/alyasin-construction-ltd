@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import { StatisticsBand } from "@/components/sections/StatisticsBand";
+import { ContactSection } from "@/components/sections/ContactSection";
+
+export const metadata: Metadata = {
+  title: "Client Testimonials & Reviews",
+  description:
+    "Read verified client reviews from homeowners and commercial developers across Didsbury, Altrincham, Wythenshawe, Sale, and Greater Manchester.",
+};
+
+export default function TestimonialsPage() {
+  return (
+    <>
+      <PageHeader
+        eyebrow="Client Reputation"
+        title="What Our Clients Say"
+        description="99% client satisfaction across residential extensions, complete house renovations, roofing restorations, and commercial fit-outs."
+        breadcrumb="Testimonials"
+      />
+      <TestimonialsSection />
+      <StatisticsBand />
+      <ContactSection />
+    </>
+  );
+}
