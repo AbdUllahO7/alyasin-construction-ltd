@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Phone, MapPin, Clock, Send, CheckCircle2, Mail } from "lucide-react";
+import { MapPin, Clock, Send, CheckCircle2, Mail } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -35,15 +36,17 @@ export function ContactSection() {
 
             <div className="space-y-4">
               <a
-                href={COMPANY.phoneHref}
-                className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5 hover:border-[#d4a253]/60 transition-colors"
+                href={COMPANY.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5 hover:border-[#25D366]/60 transition-colors"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a253]/15 text-[#d4a253]">
-                  <Phone className="h-5 w-5" />
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#25D366]/15 text-[#25D366]">
+                  <FaWhatsapp className="h-5 w-5" />
                 </div>
                 <div>
                   <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
-                    {t.contact.telLabel}
+                    WhatsApp
                   </p>
                   <p className="font-display text-lg font-bold text-white">
                     {COMPANY.phone}
@@ -118,8 +121,13 @@ export function ContactSection() {
                   </h3>
                   <p className="max-w-md mx-auto text-sm text-white/70">
                     {t.contact.successBody}{" "}
-                    <a href={COMPANY.phoneHref} className="text-[#d4a253] underline">
-                      {COMPANY.phone}
+                    <a
+                      href={COMPANY.whatsappHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#25D366] underline"
+                    >
+                      WhatsApp: {COMPANY.phone}
                     </a>
                     .
                   </p>

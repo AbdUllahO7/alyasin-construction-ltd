@@ -6,10 +6,10 @@ import {
   CheckCircle2,
   Clock,
   ShieldCheck,
-  Phone,
   ArrowLeft,
   ArrowUpRight,
 } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import type { ServiceItem } from "@/data/services";
 import { COMPANY } from "@/data/company";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -137,11 +137,13 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
 
                 <div className="space-y-3 pt-2">
                   <a
-                    href={COMPANY.phoneHref}
-                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#d4a253] to-[#e27d2d] py-4 text-sm font-semibold text-[#070709] hover:brightness-110 transition-all"
+                    href={COMPANY.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#070709] hover:brightness-110 transition-all"
                   >
-                    <Phone className="h-4 w-4" />
-                    {p.serviceDetail.callPrefix} {COMPANY.phone}
+                    <FaWhatsapp className="h-5 w-5" />
+                    WhatsApp {COMPANY.phone}
                   </a>
                   <Link
                     href="/contact"

@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Phone, MapPin, Clock, ShieldCheck, ArrowUpRight, Mail } from "lucide-react";
+import { MapPin, Clock, ShieldCheck, ArrowUpRight, Mail } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -28,11 +29,13 @@ export function Footer() {
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <a
-              href={COMPANY.phoneHref}
+              href={COMPANY.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#d4a253] to-[#e27d2d] px-7 py-4 text-sm font-semibold text-[#070709] shadow-lg hover:brightness-110 transition-all"
             >
-              <Phone className="h-4 w-4" />
-              {COMPANY.phone}
+              <FaWhatsapp className="h-4 w-4" />
+              WhatsApp: {COMPANY.phone}
             </a>
             <Link
               href="/contact"
@@ -116,8 +119,13 @@ export function Footer() {
                 <span>{COMPANY.address.full}</span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="h-4 w-4 text-[#d4a253] shrink-0" />
-                <a href={COMPANY.phoneHref} className="font-mono hover:text-[#d4a253] transition-colors">
+                <FaWhatsapp className="h-4 w-4 text-[#25D366] shrink-0" />
+                <a
+                  href={COMPANY.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono hover:text-[#25D366] transition-colors"
+                >
                   {COMPANY.phone}
                 </a>
               </li>

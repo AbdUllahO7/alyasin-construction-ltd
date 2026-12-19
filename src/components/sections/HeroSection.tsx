@@ -2,7 +2,8 @@
 
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Phone, ShieldCheck } from "lucide-react";
+import { ArrowDown, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
@@ -100,10 +101,12 @@ export function HeroSection() {
             </MagneticButton>
 
             <a
-              href={COMPANY.phoneHref}
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/40 px-5 py-3.5 text-sm font-mono text-white/90 hover:border-[#d4a253] hover:text-[#d4a253] transition-colors"
+              href={COMPANY.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/40 px-5 py-3.5 text-sm font-mono text-white/90 hover:border-[#25D366] hover:text-[#25D366] transition-colors"
             >
-              <Phone className="h-4 w-4 text-[#d4a253]" />
+              <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
               {COMPANY.phone}
             </a>
           </motion.div>

@@ -4,7 +4,8 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Phone, Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -102,10 +103,12 @@ export function Navbar() {
             <LanguageSwitcher className="hidden sm:inline-flex" />
 
             <a
-              href={COMPANY.phoneHref}
-              className="hidden xl:inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs font-mono text-white/90 hover:border-[#d4a253]/60 hover:text-[#d4a253] transition-colors"
+              href={COMPANY.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden xl:inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs font-mono text-white/90 hover:border-[#25D366]/60 hover:text-[#25D366] transition-colors"
             >
-              <Phone className="h-3.5 w-3.5 text-[#d4a253]" />
+              <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
               {COMPANY.phone}
             </a>
 
@@ -167,11 +170,13 @@ export function Navbar() {
               })}
               <div className="mt-3 pt-4 border-t border-white/10 flex flex-col gap-3">
                 <a
-                  href={COMPANY.phoneHref}
-                  className="flex items-center justify-center gap-2 rounded-full border border-[#d4a253]/40 bg-[#d4a253]/10 py-3 text-sm font-mono text-[#d4a253]"
+                  href={COMPANY.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 rounded-full border border-[#25D366]/40 bg-[#25D366]/10 py-3 text-sm font-mono text-[#25D366]"
                 >
-                  <Phone className="h-4 w-4" />
-                  {t.nav.callPrefix} {COMPANY.phone}
+                  <FaWhatsapp className="h-4 w-4" />
+                  WhatsApp {COMPANY.phone}
                 </a>
               </div>
             </div>
