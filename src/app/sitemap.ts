@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SERVICES } from "@/data/services";
+import { FEATURED_PROJECTS } from "@/data/media";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://alyasinconstruction.co.uk";
@@ -29,5 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...serviceRoutes];
+  const projectRoutes = FEATURED_PROJECTS.map((p) => ({
+    url: `${baseUrl}/projects/${p.id}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.78,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...projectRoutes];
 }

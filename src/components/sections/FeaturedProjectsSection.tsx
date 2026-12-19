@@ -109,14 +109,28 @@ export function FeaturedProjectsSection() {
                   </span>
                 </div>
                 <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold text-white">
-                  {projTitle}
+                  <Link
+                    href={`/projects/${project.id}`}
+                    className="hover:text-[#d4a253] transition-colors"
+                  >
+                    {projTitle}
+                  </Link>
                 </h3>
                 <p className="mt-2 text-sm text-white/65 leading-relaxed">
                   {projTr?.description ?? project.description}
                 </p>
-                <p className="mt-4 font-mono text-[11px] uppercase tracking-wider text-white/45">
-                  {projTr?.scope ?? project.scope}
-                </p>
+                <div className="mt-4 pt-4 border-t border-white/10 flex items-center justify-between gap-4">
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-white/45">
+                    {projTr?.scope ?? project.scope}
+                  </p>
+                  <Link
+                    href={`/projects/${project.id}`}
+                    className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-[#d4a253] shrink-0 hover:gap-2 transition-all"
+                  >
+                    {t.services.explore}
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
               </div>
             </motion.article>
             );
