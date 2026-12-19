@@ -16,11 +16,12 @@ import {
 } from "@/data/media";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { GALLERY_I18N } from "@/i18n/gallery-translations";
 
 const BATCH_SIZE = 18;
 
 export function MasonryGallery() {
-  const { p } = useLanguage();
+  const { p, locale } = useLanguage();
   const [category, setCategory] = useState<MediaCategory>("All");
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
   const galleryRef = useRef<HTMLDivElement>(null);
@@ -70,7 +71,7 @@ export function MasonryGallery() {
     return () => {
       instance.destroy();
     };
-  }, [visibleItems.length, category]);
+  }, [visibleItems.length, category, locale]);
 
   return (
     <div className="space-y-10">
@@ -110,17 +111,21 @@ export function MasonryGallery() {
         ref={galleryRef}
         className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6"
       >
-        {visibleItems.map((item) => (
+        {visibleItems.map((item) => {
+          const tr = locale !== "en" ? GALLERY_I18N[locale]?.[item.id] : undefined;
+          const title = tr?.title ?? item.title;
+          const caption = tr?.caption ?? item.caption;
+          return (
           <a
             key={item.id}
             href={item.src}
-            data-sub-html={`<h4>${item.title}</h4><p>${item.location} — ${item.caption}</p>`}
+            data-sub-html={`<h4>${title}</h4><p>${item.location} — ${caption}</p>`}
             className="lg-item group relative block break-inside-avoid overflow-hidden rounded-3xl border border-white/10 bg-[#111216] transition-all hover:border-[#d4a253]/55"
           >
             <div className="relative w-full overflow-hidden">
               <Image
                 src={item.src}
-                alt={item.title}
+                alt={title}
                 width={item.width}
                 height={item.height}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -139,7 +144,7 @@ export function MasonryGallery() {
 
               <div className="absolute bottom-4 left-4 right-4">
                 <p className="font-display text-base font-bold text-white leading-snug">
-                  {item.title}
+                  {title}
                 </p>
                 <p className="mt-1 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-white/60">
                   <MapPin className="h-3 w-3 text-[#d4a253]" />
@@ -148,7 +153,8 @@ export function MasonryGallery() {
               </div>
             </div>
           </a>
-        ))}
+          );
+        })}
       </div>
 
       {/* Infinite Scroll Sentinel */}
