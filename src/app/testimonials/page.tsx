@@ -14,6 +14,7 @@ export default function TestimonialsPage() {
   return (
     <>
       <PageHeader
+        pageKey="testimonials"
         eyebrow="Client Reputation"
         title="What Our Clients Say"
         description="99% client satisfaction across residential extensions, complete house renovations, roofing restorations, and commercial fit-outs."

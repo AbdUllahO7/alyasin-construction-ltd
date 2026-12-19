@@ -13,6 +13,7 @@ export default function FaqPage() {
   return (
     <>
       <PageHeader
+        pageKey="faq"
         eyebrow="Technical & Commercial Guidance"
         title="Frequently Asked Questions"
         description="Clear answers on UK Building Control, structural guarantees, fixed-price schedules, and how we manage your renovation from survey to handover."

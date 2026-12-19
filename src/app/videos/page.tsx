@@ -13,6 +13,7 @@ export default function VideosPage() {
   return (
     <>
       <PageHeader
+        pageKey="videos"
         eyebrow="Site Reels • 16 Videos"
         title="Construction Video Showcase"
         description="Hover any card for instant preview or click to open our fullscreen cinema player across roofing, structural extensions, plastering, and commercial fit-outs."

@@ -14,6 +14,7 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
+        pageKey="services"
         eyebrow="17 Specialist Disciplines"
         title="Residential & Commercial Construction Services"
         description="Every discipline is delivered in-house by vetted UK tradespeople, structural engineers, and dedicated project managers under a single fixed-price contract."

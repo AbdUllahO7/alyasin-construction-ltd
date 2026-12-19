@@ -16,7 +16,7 @@ const VIDEO_CATS = [
 ] as const;
 
 export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
-  const { t } = useLanguage();
+  const { t, p } = useLanguage();
   const [category, setCategory] = useState<(typeof VIDEO_CATS)[number]>("All");
   const [activeVideo, setActiveVideo] = useState<VideoItem | null>(null);
 
@@ -53,7 +53,7 @@ export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
                     : "border border-white/15 bg-white/[0.03] text-white/70 hover:text-white"
                 )}
               >
-                {cat}
+                {p.mediaCategories[cat]}
               </button>
             ))}
           </div>

@@ -15,10 +15,12 @@ import {
   type MediaCategory,
 } from "@/data/media";
 import { cn } from "@/lib/utils";
+import { useLanguage } from "@/components/providers/LanguageProvider";
 
 const BATCH_SIZE = 18;
 
 export function MasonryGallery() {
+  const { p } = useLanguage();
   const [category, setCategory] = useState<MediaCategory>("All");
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
   const galleryRef = useRef<HTMLDivElement>(null);
@@ -92,14 +94,14 @@ export function MasonryGallery() {
                     : "border border-white/15 bg-white/[0.03] text-white/75 hover:border-white/35 hover:text-white"
                 )}
               >
-                {cat} ({count})
+                {p.mediaCategories[cat]} ({count})
               </button>
             );
           })}
         </div>
 
         <p className="font-mono text-xs text-white/50">
-          Showing {visibleItems.length} of {filtered.length} verified site photographs
+          {p.galleryUi.showing} {visibleItems.length} {p.galleryUi.of} {filtered.length} {p.galleryUi.photosLabel}
         </p>
       </div>
 
@@ -128,7 +130,7 @@ export function MasonryGallery() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#070709] via-transparent to-black/20 opacity-85 group-hover:opacity-95 transition-opacity" />
 
               <span className="absolute top-4 left-4 rounded-full bg-black/65 backdrop-blur-md border border-white/10 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-[#d4a253]">
-                {item.category}
+                {p.mediaCategories[item.category]}
               </span>
 
               <span className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full glass-panel text-white opacity-0 group-hover:opacity-100 transition-opacity">
@@ -159,7 +161,7 @@ export function MasonryGallery() {
             }
             className="rounded-full border border-white/20 bg-white/[0.04] px-7 py-3 text-xs font-mono uppercase tracking-wider text-white hover:border-[#d4a253] cursor-pointer"
           >
-            Load More Photographs ({filtered.length - visibleCount} remaining)
+            {p.galleryUi.loadMore} ({filtered.length - visibleCount} {p.galleryUi.remaining})
           </button>
         </div>
       )}

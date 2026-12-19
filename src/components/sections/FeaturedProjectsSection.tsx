@@ -19,7 +19,7 @@ const PROJECT_FILTERS: MediaCategory[] = [
 ];
 
 export function FeaturedProjectsSection() {
-  const { t } = useLanguage();
+  const { t, p } = useLanguage();
   const [filter, setFilter] = useState<MediaCategory>("All");
   const [lightboxImg, setLightboxImg] = useState<{ src: string; title: string } | null>(null);
 
@@ -55,7 +55,7 @@ export function FeaturedProjectsSection() {
                     : "border border-white/15 bg-white/[0.03] text-white/70 hover:text-white"
                 )}
               >
-                {cat}
+                {p.mediaCategories[cat]}
               </button>
             ))}
           </div>
@@ -98,7 +98,7 @@ export function FeaturedProjectsSection() {
 
               <div className="p-6 sm:p-7">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[#d4a253]">
-                  <span>{project.category}</span>
+                  <span>{p.mediaCategories[project.category]}</span>
                   <span className="inline-flex items-center gap-1 text-white/55">
                     <MapPin className="h-3.5 w-3.5 text-[#d4a253]" />
                     {project.location}

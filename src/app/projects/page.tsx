@@ -14,6 +14,7 @@ export default function ProjectsPage() {
   return (
     <>
       <PageHeader
+        pageKey="projects"
         eyebrow="Portfolio"
         title="Signature Residential & Commercial Projects"
         description="Real site photography and completed architectural transformations delivered across Greater Manchester, Cheshire, and the North West."

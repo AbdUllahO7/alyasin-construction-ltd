@@ -12,6 +12,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
+        pageKey="contact"
         eyebrow={`Manchester M22 8DA • ${COMPANY.phone}`}
         title="Book Your On-Site Architectural Survey"
         description="Speak directly with our construction director or submit your project brief for a fixed-price, itemised quotation within 48 hours."

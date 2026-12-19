@@ -15,6 +15,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
+        pageKey="about"
         eyebrow={`Registered UK Practice • Co. No. ${COMPANY.companyNumber}`}
         title={`About ${COMPANY.legalName}`}
         description={COMPANY.story.lead}

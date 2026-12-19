@@ -13,6 +13,7 @@ export default function GalleryPage() {
   return (
     <>
       <PageHeader
+        pageKey="gallery"
         eyebrow="Visual Archive • 49 Site Photographs"
         title="Architectural & Site Photography Gallery"
         description="Filter by trade discipline, scroll infinitely, and open any photograph in our fullscreen zoomable LightGallery viewer with swipe and keyboard navigation."
