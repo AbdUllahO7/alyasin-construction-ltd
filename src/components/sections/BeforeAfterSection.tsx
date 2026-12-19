@@ -5,11 +5,13 @@ import { BEFORE_AFTER_PAIRS } from "@/data/media";
 import { BeforeAfterSlider } from "@/components/ui/BeforeAfterSlider";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { BEFORE_AFTER_I18N } from "@/i18n/showcase-translations";
 
 export function BeforeAfterSection() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const [activeIdx, setActiveIdx] = useState(0);
   const current = BEFORE_AFTER_PAIRS[activeIdx];
+  const currentTr = locale !== "en" ? BEFORE_AFTER_I18N[locale]?.[current.id] : undefined;
 
   return (
     <section className="relative bg-[#f6f5f1] text-[#070709] py-24 sm:py-32 overflow-hidden">
@@ -33,7 +35,9 @@ export function BeforeAfterSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Selector Tabs */}
           <div className="lg:col-span-4 space-y-3">
-            {BEFORE_AFTER_PAIRS.map((pair, idx) => (
+            {BEFORE_AFTER_PAIRS.map((pair, idx) => {
+              const pairTr = locale !== "en" ? BEFORE_AFTER_I18N[locale]?.[pair.id] : undefined;
+              return (
               <button
                 key={pair.id}
                 type="button"
@@ -46,19 +50,20 @@ export function BeforeAfterSection() {
                 )}
               >
                 <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#d4a253]">
-                  {pair.category} • {pair.location}
+                  {pairTr?.category ?? pair.category} • {pair.location}
                 </p>
-                <p className="mt-1 font-display text-lg font-bold">{pair.title}</p>
+                <p className="mt-1 font-display text-lg font-bold">{pairTr?.title ?? pair.title}</p>
                 <p
                   className={cn(
                     "mt-2 text-xs leading-relaxed",
                     activeIdx === idx ? "text-white/70" : "text-[#070709]/60"
                   )}
                 >
-                  {pair.summary}
+                  {pairTr?.summary ?? pair.summary}
                 </p>
               </button>
-            ))}
+              );
+            })}
           </div>
 
           {/* Interactive Slider */}
@@ -66,9 +71,9 @@ export function BeforeAfterSection() {
             <BeforeAfterSlider
               beforeSrc={current.beforeSrc}
               afterSrc={current.afterSrc}
-              beforeLabel={current.beforeLabel}
-              afterLabel={current.afterLabel}
-              title={current.title}
+              beforeLabel={currentTr?.beforeLabel ?? current.beforeLabel}
+              afterLabel={currentTr?.afterLabel ?? current.afterLabel}
+              title={currentTr?.title ?? current.title}
             />
           </div>
         </div>

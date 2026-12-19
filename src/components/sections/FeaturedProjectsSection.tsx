@@ -8,6 +8,7 @@ import { ArrowUpRight, MapPin, Expand } from "lucide-react";
 import { FEATURED_PROJECTS, type MediaCategory } from "@/data/media";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { PROJECTS_I18N } from "@/i18n/showcase-translations";
 
 const PROJECT_FILTERS: MediaCategory[] = [
   "All",
@@ -19,7 +20,7 @@ const PROJECT_FILTERS: MediaCategory[] = [
 ];
 
 export function FeaturedProjectsSection() {
-  const { t, p } = useLanguage();
+  const { t, p, locale } = useLanguage();
   const [filter, setFilter] = useState<MediaCategory>("All");
   const [lightboxImg, setLightboxImg] = useState<{ src: string; title: string } | null>(null);
 
@@ -63,7 +64,10 @@ export function FeaturedProjectsSection() {
 
         {/* Masonry / Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {items.map((project, idx) => (
+          {items.map((project, idx) => {
+            const projTr = locale !== "en" ? PROJECTS_I18N[locale]?.[project.id] : undefined;
+            const projTitle = projTr?.title ?? project.title;
+            return (
             <motion.article
               key={project.id}
               layout
@@ -79,7 +83,7 @@ export function FeaturedProjectsSection() {
               <div className={cn("relative w-full overflow-hidden", idx === 0 ? "aspect-[16/9]" : "aspect-[4/3]")}>
                 <Image
                   src={project.coverImage}
-                  alt={project.title}
+                  alt={projTitle}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -88,8 +92,8 @@ export function FeaturedProjectsSection() {
 
                 <button
                   type="button"
-                  onClick={() => setLightboxImg({ src: project.coverImage, title: project.title })}
-                  aria-label={`View ${project.title} fullscreen`}
+                  onClick={() => setLightboxImg({ src: project.coverImage, title: projTitle })}
+                  aria-label={`View ${projTitle} fullscreen`}
                   className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full glass-panel text-white opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer"
                 >
                   <Expand className="h-4 w-4" />
@@ -105,17 +109,18 @@ export function FeaturedProjectsSection() {
                   </span>
                 </div>
                 <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold text-white">
-                  {project.title}
+                  {projTitle}
                 </h3>
                 <p className="mt-2 text-sm text-white/65 leading-relaxed">
-                  {project.description}
+                  {projTr?.description ?? project.description}
                 </p>
                 <p className="mt-4 font-mono text-[11px] uppercase tracking-wider text-white/45">
-                  {project.scope}
+                  {projTr?.scope ?? project.scope}
                 </p>
               </div>
             </motion.article>
-          ))}
+            );
+          })}
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-4">

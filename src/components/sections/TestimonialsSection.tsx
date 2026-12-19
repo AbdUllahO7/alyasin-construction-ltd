@@ -5,9 +5,10 @@ import useEmblaCarousel from "embla-carousel-react";
 import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { TESTIMONIALS_I18N } from "@/i18n/showcase-translations";
 
 export function TestimonialsSection() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "start" });
 
   const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
@@ -48,38 +49,41 @@ export function TestimonialsSection() {
 
         <div className="overflow-hidden" ref={emblaRef}>
           <div className="flex -ml-6">
-            {COMPANY.testimonials.map((t) => (
+            {COMPANY.testimonials.map((item) => {
+              const tr = locale !== "en" ? TESTIMONIALS_I18N[locale]?.[item.name] : undefined;
+              return (
               <div
-                key={t.name}
+                key={item.name}
                 className="min-w-0 flex-[0_0_100%] md:flex-[0_0_50%] lg:flex-[0_0_33.333%] pl-6"
               >
                 <div className="h-full rounded-3xl glass-panel p-8 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-6">
                       <div className="flex items-center gap-1 text-[#d4a253]">
-                        {Array.from({ length: t.rating }).map((_, i) => (
+                        {Array.from({ length: item.rating }).map((_, i) => (
                           <Star key={i} className="h-4 w-4 fill-[#d4a253]" />
                         ))}
                       </div>
                       <Quote className="h-6 w-6 text-white/15" />
                     </div>
                     <p className="text-sm leading-relaxed text-white/80">
-                      &ldquo;{t.quote}&rdquo;
+                      &ldquo;{tr?.quote ?? item.quote}&rdquo;
                     </p>
                   </div>
 
                   <div className="mt-8 pt-5 border-t border-white/10">
                     <p className="font-display text-base font-bold text-white">
-                      {t.name}
+                      {item.name}
                     </p>
-                    <p className="text-xs text-[#d4a253] mt-0.5">{t.project}</p>
+                    <p className="text-xs text-[#d4a253] mt-0.5">{tr?.project ?? item.project}</p>
                     <p className="font-mono text-[10px] uppercase tracking-wider text-white/45 mt-1">
-                      {t.location}
+                      {item.location}
                     </p>
                   </div>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

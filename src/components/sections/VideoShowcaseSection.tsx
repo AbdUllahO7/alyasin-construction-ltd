@@ -6,6 +6,7 @@ import { Play, X, ArrowUpRight } from "lucide-react";
 import { VIDEO_ITEMS, type VideoItem } from "@/data/media";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { VIDEOS_I18N } from "@/i18n/showcase-translations";
 
 const VIDEO_CATS = [
   "All",
@@ -16,7 +17,7 @@ const VIDEO_CATS = [
 ] as const;
 
 export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
-  const { t, p } = useLanguage();
+  const { t, p, locale } = useLanguage();
   const [category, setCategory] = useState<(typeof VIDEO_CATS)[number]>("All");
   const [activeVideo, setActiveVideo] = useState<VideoItem | null>(null);
 
@@ -95,10 +96,10 @@ export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
             <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
               <div>
                 <p className="font-mono text-[10px] uppercase tracking-widest text-[#d4a253]">
-                  {activeVideo.category} • {activeVideo.duration}
+                  {p.mediaCategories[activeVideo.category]} • {activeVideo.duration}
                 </p>
                 <h3 className="font-display text-lg font-bold text-white">
-                  {activeVideo.title}
+                  {(locale !== "en" && VIDEOS_I18N[locale]?.[activeVideo.id]?.title) || activeVideo.title}
                 </h3>
               </div>
               <button
@@ -134,7 +135,9 @@ function VideoCard({
   video: VideoItem;
   onOpen: () => void;
 }) {
+  const { p, locale } = useLanguage();
   const vidRef = useRef<HTMLVideoElement>(null);
+  const tr = locale !== "en" ? VIDEOS_I18N[locale]?.[video.id] : undefined;
 
   const handleMouseEnter = () => {
     vidRef.current?.play().catch(() => {});
@@ -182,7 +185,7 @@ function VideoCard({
         </div>
 
         <span className="absolute top-4 left-4 rounded-full bg-black/65 backdrop-blur-md border border-white/10 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-white">
-          {video.category}
+          {p.mediaCategories[video.category]}
         </span>
         <span className="absolute top-4 right-4 rounded-full bg-[#d4a253] px-2.5 py-1 font-mono text-[10px] font-bold text-[#070709]">
           {video.duration}
@@ -190,10 +193,10 @@ function VideoCard({
 
         <div className="absolute bottom-5 left-5 right-5">
           <h3 className="font-display text-lg font-bold text-white">
-            {video.title}
+            {tr?.title ?? video.title}
           </h3>
           <p className="mt-1 text-xs text-white/70 line-clamp-2">
-            {video.description}
+            {tr?.description ?? video.description}
           </p>
         </div>
       </div>

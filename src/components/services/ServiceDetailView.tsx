@@ -15,6 +15,7 @@ import { COMPANY } from "@/data/company";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { useLanguage } from "@/components/providers/LanguageProvider";
+import { SERVICE_DETAILS_I18N } from "@/i18n/services-translations";
 
 interface ServiceDetailViewProps {
   service: ServiceItem;
@@ -24,9 +25,15 @@ interface ServiceDetailViewProps {
 export function ServiceDetailView({ service, related }: ServiceDetailViewProps) {
   const { t, p, locale } = useLanguage();
   const localizedService = t.services.items[service.slug];
+  const extraDetails =
+    locale !== "en" ? SERVICE_DETAILS_I18N[locale]?.[service.slug] : undefined;
   const title = localizedService?.title ?? service.title;
   const shortDescription =
     localizedService?.shortDescription ?? service.shortDescription;
+  const overview = extraDetails?.overview ?? service.overview;
+  const deliverables = extraDetails?.deliverables ?? service.deliverables;
+  const timeline = extraDetails?.timeline ?? service.timeline;
+  const guarantee = extraDetails?.guarantee ?? service.guarantee;
   const categoryLabel = t.services.categories[service.category];
 
   return (
@@ -68,9 +75,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                   {p.serviceDetail.scopeHeading}
                 </h2>
                 <p className="text-base leading-relaxed text-white/75">
-                  {locale === "en"
-                    ? service.overview
-                    : `${shortDescription} ${p.serviceDetail.overviewPrefix}`}
+                  {overview}
                 </p>
               </div>
 
@@ -99,7 +104,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                   {p.serviceDetail.deliverablesHeading}
                 </h3>
                 <ul className="space-y-3.5">
-                  {service.deliverables.map((item) => (
+                  {deliverables.map((item) => (
                     <li
                       key={item}
                       className="flex items-start gap-3 text-sm text-white/80"
@@ -117,9 +122,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                       {p.serviceDetail.timelineLabel}
                     </p>
                     <p className="font-display text-sm font-bold text-white mt-0.5">
-                      {locale === "en"
-                        ? service.timeline
-                        : p.serviceDetail.timelineUnit}
+                      {timeline}
                     </p>
                   </div>
                   <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
@@ -128,9 +131,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                       {p.serviceDetail.warrantyLabel}
                     </p>
                     <p className="font-display text-sm font-bold text-white mt-0.5">
-                      {locale === "en"
-                        ? service.guarantee
-                        : p.serviceDetail.guaranteeLabel}
+                      {guarantee}
                     </p>
                   </div>
                 </div>
