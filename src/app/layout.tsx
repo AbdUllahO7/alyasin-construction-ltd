@@ -1,0 +1,137 @@
+import type { Metadata } from "next";
+import { Syne, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
+import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
+import { LanguageProvider } from "@/components/providers/LanguageProvider";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { CustomCursor } from "@/components/ui/CustomCursor";
+import { COMPANY } from "@/data/company";
+
+const syne = Syne({
+  subsets: ["latin"],
+  variable: "--font-syne",
+  display: "swap",
+  weight: ["500", "600", "700", "800"],
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains",
+  display: "swap",
+  weight: ["400", "500"],
+});
+
+const SITE_URL = "https://alyasinconstruction.co.uk";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: `${COMPANY.legalName} | Luxury Construction & Property Renovation Manchester`,
+    template: `%s | ${COMPANY.legalName}`,
+  },
+  description:
+    "Premier Manchester & North West UK residential and commercial renovation specialists. House extensions, loft conversions, kitchens, bathrooms, roofing, plastering & commercial fit-outs. Company No. 17464761.",
+  keywords: [
+    "Alyasin Construction Ltd",
+    "Manchester construction company",
+    "house extensions Manchester",
+    "loft conversions Cheshire",
+    "property refurbishment M22",
+    "commercial fit-out Manchester",
+    "luxury home renovation UK",
+    "roofing and plastering Manchester",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: SITE_URL,
+    siteName: COMPANY.legalName,
+    title: `${COMPANY.legalName} | Architectural Renovation & Construction`,
+    description:
+      "Turnkey residential & commercial construction, house extensions, loft conversions, and luxury property refurbishment in Manchester M22 8DA.",
+    images: [
+      {
+        url: "/media/images/extension-finished-luxury-exterior-45.jpeg",
+        width: 1600,
+        height: 1200,
+        alt: "ALYASIN CONSTRUCTION LTD Completed Architectural Extension",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${COMPANY.legalName} | Luxury Construction Manchester`,
+    description:
+      "Residential & commercial renovation, house extensions, roofing & interior architecture in Greater Manchester.",
+    images: ["/media/images/extension-finished-luxury-exterior-45.jpeg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "GeneralContractor"],
+    name: COMPANY.legalName,
+    legalName: COMPANY.legalName,
+    taxID: COMPANY.companyNumber,
+    url: SITE_URL,
+    telephone: COMPANY.phoneFormatted,
+    image: `${SITE_URL}/media/images/extension-finished-luxury-exterior-45.jpeg`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: COMPANY.address.street,
+      addressLocality: COMPANY.address.city,
+      postalCode: COMPANY.address.postcode,
+      addressCountry: "GB",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: COMPANY.address.coordinates.lat,
+      longitude: COMPANY.address.coordinates.lng,
+    },
+    areaServed: COMPANY.serviceAreas,
+    openingHours: "Mo-Sa 07:30-19:00",
+    priceRange: "£££",
+  };
+
+  return (
+    <html
+      lang="en-GB"
+      className={`${syne.variable} ${jakarta.variable} ${jetbrains.variable}`}
+    >
+      <body className="bg-[#070709] text-[#f6f5f1] antialiased selection:bg-[#d4a253]/30">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <LanguageProvider>
+          <SmoothScrollProvider>
+            <CustomCursor />
+            <Navbar />
+            <main className="min-h-screen">{children}</main>
+            <Footer />
+          </SmoothScrollProvider>
+        </LanguageProvider>
+      </body>
+    </html>
+  );
+}
