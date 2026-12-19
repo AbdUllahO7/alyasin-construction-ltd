@@ -1,19 +1,69 @@
 "use client";
 
 import { useState } from "react";
-import { MapPin, Clock, Send, CheckCircle2, Mail } from "lucide-react";
+import { MapPin, Clock, Send, CheckCircle2, Mail, Loader2 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 
 export function ContactSection() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [whatsappUrl, setWhatsappUrl] = useState<string>(COMPANY.whatsappHref);
+  const [mailtoUrl, setMailtoUrl] = useState<string>(`mailto:${COMPANY.email}`);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
+    setIsSubmitting(true);
+    setError(null);
+
+    const formData = new FormData(e.currentTarget);
+    const serviceSlug = String(formData.get("service") ?? "");
+    const serviceTitle =
+      t.services.items[serviceSlug]?.title ??
+      SERVICES.find((s) => s.slug === serviceSlug)?.title ??
+      serviceSlug;
+
+    const payload = {
+      name: String(formData.get("name") ?? ""),
+      phone: String(formData.get("phone") ?? ""),
+      postcode: String(formData.get("postcode") ?? ""),
+      service: serviceTitle,
+      details: String(formData.get("details") ?? ""),
+      locale,
+    };
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Failed to submit enquiry.");
+      }
+
+      setWhatsappUrl(data.whatsappUrl || COMPANY.whatsappHref);
+      setMailtoUrl(data.mailtoUrl || `mailto:${COMPANY.email}`);
+      setSubmitted(true);
+
+      if (data.whatsappUrl) {
+        window.open(data.whatsappUrl, "_blank", "noopener,noreferrer");
+      }
+    } catch {
+      const fallbackText = `Name: ${payload.name}\nPhone: ${payload.phone}\nPostcode: ${payload.postcode}\nService: ${payload.service}\nDetails: ${payload.details}`;
+      const fallbackWa = `${COMPANY.whatsappHref}?text=${encodeURIComponent(fallbackText)}`;
+      setWhatsappUrl(fallbackWa);
+      setSubmitted(true);
+      window.open(fallbackWa, "_blank", "noopener,noreferrer");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -114,27 +164,38 @@ export function ContactSection() {
           <div className="lg:col-span-7">
             <div className="rounded-3xl glass-panel p-8 sm:p-10">
               {submitted ? (
-                <div className="py-16 text-center space-y-4">
+                <div className="py-12 text-center space-y-5">
                   <CheckCircle2 className="mx-auto h-14 w-14 text-[#d4a253]" />
                   <h3 className="font-display text-2xl font-bold text-white">
                     {t.contact.successTitle}
                   </h3>
                   <p className="max-w-md mx-auto text-sm text-white/70">
-                    {t.contact.successBody}{" "}
+                    {t.contact.successBody}
+                  </p>
+
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                     <a
-                      href={COMPANY.whatsappHref}
+                      href={whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#25D366] underline"
+                      className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-xs font-semibold text-[#070709] hover:brightness-110 transition-all"
                     >
+                      <FaWhatsapp className="h-4 w-4" />
                       WhatsApp: {COMPANY.phone}
                     </a>
-                    .
-                  </p>
+                    <a
+                      href={mailtoUrl}
+                      className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-xs font-medium text-white hover:border-[#d4a253] transition-colors"
+                    >
+                      <Mail className="h-4 w-4 text-[#d4a253]" />
+                      {COMPANY.email}
+                    </a>
+                  </div>
+
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="mt-4 rounded-full border border-white/20 px-6 py-2.5 text-xs uppercase tracking-wider text-white hover:border-[#d4a253] cursor-pointer"
+                    className="mt-4 rounded-full border border-white/20 px-6 py-2.5 text-xs uppercase tracking-wider text-white/75 hover:border-[#d4a253] cursor-pointer"
                   >
                     {t.contact.submitAnother}
                   </button>
@@ -149,6 +210,12 @@ export function ContactSection() {
                       {t.contact.formSubtitle}
                     </p>
                   </div>
+
+                  {error && (
+                    <div className="rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-xs text-red-200">
+                      {error}
+                    </div>
+                  )}
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
@@ -227,9 +294,14 @@ export function ContactSection() {
 
                   <button
                     type="submit"
-                    className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#d4a253] via-[#dfac5c] to-[#e27d2d] px-8 py-4 text-sm font-semibold text-[#070709] shadow-lg hover:brightness-110 transition-all cursor-pointer"
+                    disabled={isSubmitting}
+                    className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#d4a253] via-[#dfac5c] to-[#e27d2d] px-8 py-4 text-sm font-semibold text-[#070709] shadow-lg hover:brightness-110 transition-all cursor-pointer disabled:opacity-60"
                   >
-                    <Send className="h-4 w-4" />
+                    {isSubmitting ? (
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                    ) : (
+                      <Send className="h-4 w-4" />
+                    )}
                     {t.contact.submitBtn}
                   </button>
                 </form>
