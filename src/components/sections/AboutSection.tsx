@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
-import { ArrowUpRight, CheckCircle2, Building } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Building, FileDown } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 
@@ -17,7 +17,7 @@ const BlueprintStructureScene = dynamic(
 );
 
 export function AboutSection() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   return (
     <section
       id="about"
@@ -136,7 +136,7 @@ export function AboutSection() {
               </span>
             </div>
 
-            <div className="pt-2">
+            <div className="pt-2 flex flex-wrap items-center gap-3">
               <Link
                 href="/about"
                 className="inline-flex items-center gap-2 rounded-full bg-[#070709] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#d4a253] hover:text-[#070709] transition-colors"
@@ -144,6 +144,20 @@ export function AboutSection() {
                 {t.about.cta}
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
+              <a
+                href="/docs/ALYACIN.pdf"
+                download="ALYASIN-CONSTRUCTION-LTD-Certificate.pdf"
+                className="inline-flex items-center gap-2 rounded-full border border-[#070709]/20 bg-white px-6 py-3.5 text-sm font-semibold text-[#070709] hover:border-[#d4a253] hover:text-[#b8822e] transition-colors"
+              >
+                <FileDown className="h-4 w-4 text-[#d4a253]" />
+                {locale === "ar"
+                  ? "ملف الشركة (PDF)"
+                  : locale === "de"
+                  ? "Firmenprofil (PDF)"
+                  : locale === "fr"
+                  ? "Profil Entreprise (PDF)"
+                  : "Company Profile (PDF)"}
+              </a>
             </div>
           </motion.div>
         </div>

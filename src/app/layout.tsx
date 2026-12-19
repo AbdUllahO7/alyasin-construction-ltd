@@ -6,6 +6,8 @@ import { LanguageProvider } from "@/components/providers/LanguageProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
+import { Preloader } from "@/components/ui/Preloader";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { COMPANY } from "@/data/company";
 
 const syne = Syne({
@@ -133,6 +135,8 @@ export default function RootLayout({
         />
         <LanguageProvider>
           <SmoothScrollProvider>
+            <Preloader />
+            <ScrollProgress />
             <CustomCursor />
             <Navbar />
             <main className="min-h-screen">{children}</main>

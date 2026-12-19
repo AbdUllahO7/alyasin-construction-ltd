@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { MapPin, Clock, ShieldCheck, ArrowUpRight, Mail } from "lucide-react";
+import { MapPin, Clock, ShieldCheck, ArrowUpRight, Mail, FileDown } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 
 export function Footer() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
 
   return (
     <footer className="relative border-t border-white/10 bg-[#050507] text-white overflow-hidden">
@@ -67,9 +67,25 @@ export function Footer() {
             <p className="text-sm leading-relaxed text-white/60">
               {t.footer.brandSummary}
             </p>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-white/70">
-              <ShieldCheck className="h-4 w-4 text-[#d4a253]" />
-              {t.footer.registeredIn}
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-white/70">
+                <ShieldCheck className="h-4 w-4 text-[#d4a253]" />
+                {t.footer.registeredIn}
+              </div>
+              <a
+                href="/docs/ALYACIN.pdf"
+                download="ALYASIN-CONSTRUCTION-LTD-Certificate.pdf"
+                className="inline-flex items-center gap-2 rounded-full border border-[#d4a253]/35 bg-[#d4a253]/10 px-3.5 py-1.5 text-xs font-medium text-[#d4a253] hover:bg-[#d4a253] hover:text-[#070709] transition-colors"
+              >
+                <FileDown className="h-3.5 w-3.5" />
+                {locale === "ar"
+                  ? "تحميل ملف الشركة (PDF)"
+                  : locale === "de"
+                  ? "Firmenprofil (PDF)"
+                  : locale === "fr"
+                  ? "Profil PDF"
+                  : "Company PDF"}
+              </a>
             </div>
           </div>
 
