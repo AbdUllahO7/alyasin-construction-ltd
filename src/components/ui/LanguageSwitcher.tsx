@@ -5,7 +5,7 @@ import { useLanguage } from "@/components/providers/LanguageProvider";
 import { LOCALE_LABELS, type Locale } from "@/i18n/dictionaries";
 import { cn } from "@/lib/utils";
 
-const LOCALES: Locale[] = ["en", "de", "fr"];
+const LOCALES: Locale[] = ["en", "de", "fr", "ar"];
 
 export function LanguageSwitcher({ className }: { className?: string }) {
   const { locale, setLocale } = useLanguage();

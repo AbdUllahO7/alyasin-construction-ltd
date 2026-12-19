@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Syne, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Syne, Plus_Jakarta_Sans, JetBrains_Mono, Cairo } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { LanguageProvider } from "@/components/providers/LanguageProvider";
@@ -27,6 +27,13 @@ const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
   display: "swap",
   weight: ["400", "500"],
+});
+
+const cairo = Cairo({
+  subsets: ["arabic", "latin"],
+  variable: "--font-arabic",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
 
 const SITE_URL = "https://alyasinconstruction.co.uk";
@@ -116,7 +123,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-GB"
-      className={`${syne.variable} ${jakarta.variable} ${jetbrains.variable}`}
+      className={`${syne.variable} ${jakarta.variable} ${jetbrains.variable} ${cairo.variable}`}
     >
       <body className="bg-[#070709] text-[#f6f5f1] antialiased selection:bg-[#d4a253]/30">
         <script

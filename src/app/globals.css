@@ -18,8 +18,8 @@
   --color-gold: var(--accent-gold);
   --color-amber: var(--accent-amber);
   --color-concrete: var(--concrete-gray);
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-syne), var(--font-jakarta), sans-serif;
+  --font-sans: var(--font-jakarta), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-syne), var(--font-arabic), var(--font-jakarta), sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
