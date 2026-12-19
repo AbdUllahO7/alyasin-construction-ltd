@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Phone, MapPin, Clock, Send, CheckCircle2 } from "lucide-react";
+import { Phone, MapPin, Clock, Send, CheckCircle2, Mail } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -47,6 +47,23 @@ export function ContactSection() {
                   </p>
                   <p className="font-display text-lg font-bold text-white">
                     {COMPANY.phone}
+                  </p>
+                </div>
+              </a>
+
+              <a
+                href={`mailto:${COMPANY.email}`}
+                className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5 hover:border-[#d4a253]/60 transition-colors"
+              >
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a253]/15 text-[#d4a253]">
+                  <Mail className="h-5 w-5" />
+                </div>
+                <div>
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                    Email
+                  </p>
+                  <p className="text-sm font-medium text-white break-all">
+                    {COMPANY.email}
                   </p>
                 </div>
               </a>

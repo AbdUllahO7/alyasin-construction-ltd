@@ -10,7 +10,7 @@ export const COMPANY = {
   phoneHref: "tel:+447361337726",
   phoneFormatted: "+44 7361 337726",
   whatsappHref: "https://wa.me/447361337726",
-  email: "enquiries@alyasinconstruction.co.uk",
+  email: "Muhammedalyasin2@gmail.com",
   address: {
     street: "Mullacre Rd",
     city: "Manchester",

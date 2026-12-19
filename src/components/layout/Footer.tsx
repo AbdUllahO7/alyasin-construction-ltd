@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Phone, MapPin, Clock, ShieldCheck, ArrowUpRight } from "lucide-react";
+import { Phone, MapPin, Clock, ShieldCheck, ArrowUpRight, Mail } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -119,6 +119,12 @@ export function Footer() {
                 <Phone className="h-4 w-4 text-[#d4a253] shrink-0" />
                 <a href={COMPANY.phoneHref} className="font-mono hover:text-[#d4a253] transition-colors">
                   {COMPANY.phone}
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="h-4 w-4 text-[#d4a253] shrink-0" />
+                <a href={`mailto:${COMPANY.email}`} className="hover:text-[#d4a253] transition-colors break-all">
+                  {COMPANY.email}
                 </a>
               </li>
               <li className="flex items-center gap-3">
