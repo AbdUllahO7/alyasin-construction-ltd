@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 31536000,
   },
   transpilePackages: ["three"],
+  experimental: {
+    optimizePackageImports: ["lucide-react", "react-icons"],
+  },
 };
 
 export default nextConfig;
