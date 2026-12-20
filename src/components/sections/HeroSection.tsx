@@ -79,7 +79,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.22 }}
-            className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-[#334155]"
+            className="mt-6 max-w-xl text-base sm:text-lg font-medium leading-relaxed text-[#0a192f]"
           >
             {t.hero.subtitle}
           </motion.p>
