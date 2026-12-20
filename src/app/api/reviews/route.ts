@@ -161,6 +161,17 @@ export async function POST(request: Request) {
       });
     }
 
+    if (process.env.VERCEL === "1") {
+      return NextResponse.json(
+        {
+          ok: false,
+          error:
+            "Database not configured for Production. Enable Production environment on NEXT_PUBLIC_SUPABASE_URL & SUPABASE_SERVICE_ROLE_KEY in Vercel Settings.",
+        },
+        { status: 503 }
+      );
+    }
+
     // Local persistent disk fallback (survives server restarts on your Mac)
     await fs.mkdir(LOCAL_UPLOADS_DIR, { recursive: true });
     for (const file of files) {
@@ -192,10 +203,11 @@ export async function POST(request: Request) {
       source: "local",
       review: localReview,
     });
-  } catch {
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "Could not submit review.";
     return NextResponse.json(
-      { ok: false, error: "Could not submit review." },
-      { status: 400 }
+      { ok: false, error: msg },
+      { status: 500 }
     );
   }
 }
