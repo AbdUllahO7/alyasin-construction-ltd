@@ -3,12 +3,18 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { StatisticsBand } from "@/components/sections/StatisticsBand";
 import { ContactSection } from "@/components/sections/ContactSection";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Client Testimonials & Reviews",
   description:
     "Read verified client reviews from homeowners and commercial developers across Didsbury, Altrincham, Wythenshawe, Sale, and Greater Manchester.",
-};
+  path: "/testimonials",
+  keywords: [
+    "Alyasin Construction reviews",
+    "trusted builders Manchester",
+  ],
+});
 
 export default function TestimonialsPage() {
   return (

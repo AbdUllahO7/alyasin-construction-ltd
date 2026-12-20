@@ -2,12 +2,19 @@ import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { MasonryGallery } from "@/components/gallery/MasonryGallery";
 import { ContactSection } from "@/components/sections/ContactSection";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Project Photo Gallery (49 Site Photographs)",
   description:
     "Interactive masonry photo gallery showcasing real extensions, roofing, plastering, porcelain bathrooms, commercial fit-outs, and landscaping by ALYASIN CONSTRUCTION LTD.",
-};
+  path: "/gallery",
+  keywords: [
+    "construction photo gallery Manchester",
+    "extension site photos UK",
+    "bathroom tiling portfolio",
+  ],
+});
 
 export default function GalleryPage() {
   return (

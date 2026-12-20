@@ -39,10 +39,20 @@ const cairo = Cairo({
   weight: ["400", "500", "600", "700"],
 });
 
-const SITE_URL = "https://alyasinbuild.co.uk";
+const SITE_URL = COMPANY.website;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  category: "Construction & Property Renovation",
+  applicationName: COMPANY.legalName,
+  authors: [{ name: COMPANY.legalName, url: SITE_URL }],
+  creator: COMPANY.legalName,
+  publisher: COMPANY.legalName,
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   title: {
     default: `${COMPANY.legalName} | Luxury Construction & Property Renovation Manchester`,
     template: `%s | ${COMPANY.legalName}`,
@@ -99,33 +109,48 @@ export default function RootLayout({
 }>) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "GeneralContractor"],
-    name: COMPANY.legalName,
-    legalName: COMPANY.legalName,
-    taxID: COMPANY.companyNumber,
-    url: SITE_URL,
-    email: COMPANY.email,
-    image: `${SITE_URL}/media/images/extension-finished-luxury-exterior-45.jpeg`,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: COMPANY.address.street,
-      addressLocality: COMPANY.address.city,
-      postalCode: COMPANY.address.postcode,
-      addressCountry: "GB",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: COMPANY.address.coordinates.lat,
-      longitude: COMPANY.address.coordinates.lng,
-    },
-    areaServed: COMPANY.serviceAreas,
-    sameAs: [
-      COMPANY.socials.facebook,
-      COMPANY.socials.instagram,
-      COMPANY.socials.tiktok,
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "GeneralContractor"],
+        "@id": `${SITE_URL}/#organization`,
+        name: COMPANY.legalName,
+        legalName: COMPANY.legalName,
+        alternateName: "alyasinbuild",
+        taxID: COMPANY.companyNumber,
+        url: SITE_URL,
+        logo: `${SITE_URL}/brand/alyasin-logo-mark.png`,
+        email: COMPANY.email,
+        image: `${SITE_URL}/media/images/extension-finished-luxury-exterior-45.jpeg`,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: COMPANY.address.street,
+          addressLocality: COMPANY.address.city,
+          postalCode: COMPANY.address.postcode,
+          addressCountry: "GB",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: COMPANY.address.coordinates.lat,
+          longitude: COMPANY.address.coordinates.lng,
+        },
+        areaServed: COMPANY.serviceAreas,
+        sameAs: [
+          COMPANY.socials.facebook,
+          COMPANY.socials.instagram,
+          COMPANY.socials.tiktok,
+        ],
+        openingHours: "Mo-Sa 07:30-19:00",
+        priceRange: "£££",
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: COMPANY.legalName,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        inLanguage: ["en-GB", "de", "fr", "ar"],
+      },
     ],
-    openingHours: "Mo-Sa 07:30-19:00",
-    priceRange: "£££",
   };
 
   return (
