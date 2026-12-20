@@ -18,6 +18,7 @@ export interface Dictionary {
     projects: string;
     gallery: string;
     videos: string;
+    reviews: string;
     contact: string;
     getQuote: string;
     callPrefix: string;
@@ -149,6 +150,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       projects: "Projects",
       gallery: "Gallery",
       videos: "Videos",
+      reviews: "Reviews",
       contact: "Contact",
       getQuote: "Get Quote",
       callPrefix: "Call",
@@ -467,6 +469,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       projects: "Projekte",
       gallery: "Galerie",
       videos: "Videos",
+      reviews: "Bewertungen",
       contact: "Kontakt",
       getQuote: "Angebot",
       callPrefix: "Anrufen",
@@ -784,6 +787,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       projects: "Projets",
       gallery: "Galerie",
       videos: "Vidéos",
+      reviews: "Avis",
       contact: "Contact",
       getQuote: "Devis",
       callPrefix: "Appeler",
@@ -1101,6 +1105,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       projects: "المشاريع",
       gallery: "معرض الصور",
       videos: "الفيديوهات",
+      reviews: "التقييمات",
       contact: "اتصل بنا",
       getQuote: "اطلب عرض سعر",
       callPrefix: "اتصل",

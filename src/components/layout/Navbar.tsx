@@ -25,6 +25,7 @@ export function Navbar() {
     { href: "/projects", label: t.nav.projects },
     { href: "/gallery", label: t.nav.gallery },
     { href: "/videos", label: t.nav.videos },
+    { href: "/testimonials", label: t.nav.reviews },
     { href: "/contact", label: t.nav.contact },
   ];
 

@@ -2,7 +2,8 @@
 
 import { useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import Link from "next/link";
+import { Star, ChevronLeft, ChevronRight, Quote, ArrowUpRight } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { TESTIMONIALS_I18N } from "@/i18n/showcase-translations";
@@ -28,6 +29,21 @@ export function TestimonialsSection() {
           </div>
 
           <div className="flex items-center gap-3">
+            <Link
+              href="/testimonials#write-review"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#0a192f] px-5 py-2.5 text-xs font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-colors shadow-sm"
+            >
+              <span>
+                {locale === "ar"
+                  ? "أضف تقييمك وصورك"
+                  : locale === "de"
+                  ? "Bewertung abgeben"
+                  : locale === "fr"
+                  ? "Laisser un avis"
+                  : "Leave a Review"}
+              </span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
             <button
               type="button"
               onClick={scrollPrev}
