@@ -109,7 +109,7 @@ export function Navbar() {
               className="hidden xl:inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-[#0a192f]/[0.04] px-3.5 py-2 text-xs font-mono text-[#0a192f] hover:border-[#25D366] hover:text-[#15803d] transition-colors"
             >
               <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
-              {COMPANY.phone}
+              <span>WhatsApp</span>
             </a>
 
             <Link
@@ -176,7 +176,7 @@ export function Navbar() {
                   className="flex items-center justify-center gap-2 rounded-full border border-[#25D366]/40 bg-[#25D366]/10 py-3 text-sm font-mono text-[#15803d]"
                 >
                   <FaWhatsapp className="h-4 w-4" />
-                  WhatsApp {COMPANY.phone}
+                  <span>WhatsApp</span>
                 </a>
               </div>
             </div>

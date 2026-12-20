@@ -99,7 +99,13 @@ export function ContactSection() {
                     WhatsApp
                   </p>
                   <p className="font-display text-lg font-bold text-[#0a192f]">
-                    {COMPANY.phone}
+                    {locale === "ar"
+                      ? "تواصل مباشر عبر واتساب"
+                      : locale === "de"
+                      ? "Direkt per WhatsApp schreiben"
+                      : locale === "fr"
+                      ? "Discuter sur WhatsApp"
+                      : "Chat with us on WhatsApp"}
                   </p>
                 </div>
               </a>
@@ -181,7 +187,9 @@ export function ContactSection() {
                       className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-xs font-semibold text-[#0a192f] hover:brightness-110 transition-all"
                     >
                       <FaWhatsapp className="h-4 w-4" />
-                      WhatsApp: {COMPANY.phone}
+                      <span>
+                        {locale === "ar" ? "فتح واتساب" : "Open WhatsApp"}
+                      </span>
                     </a>
                     <a
                       href={mailtoUrl}

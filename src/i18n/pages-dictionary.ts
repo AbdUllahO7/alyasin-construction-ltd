@@ -111,7 +111,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
         breadcrumb: "FAQ",
       },
       contact: {
-        eyebrow: "Manchester M22 8DA • 07361337726",
+        eyebrow: "Manchester M22 8DA • ALYASIN",
         title: "Book Your On-Site Architectural Survey",
         description:
           "Speak directly with our construction director or submit your project brief for a fixed-price, itemised quotation within 48 hours.",
@@ -156,7 +156,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Data Controller Information",
-        body: "This website is operated by ALYASIN CONSTRUCTION LTD, a private limited company registered in England and Wales under Company Number 17464761, with registered office at Mullacre Rd, Manchester M22 8DA, United Kingdom. Telephone: 07361337726.",
+        body: "This website is operated by ALYASIN CONSTRUCTION LTD, a private limited company registered in England and Wales under Company Number 17464761, with registered office at Mullacre Rd, Manchester M22 8DA, United Kingdom. Email: Muhammedalyasin2@gmail.com.",
       },
       {
         heading: "2. Information We Collect",
@@ -168,7 +168,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
       },
       {
         heading: "4. Your UK GDPR Rights",
-        body: "You have the right to request access, rectification, or erasure of your personal data at any time by calling 07361337726 or writing to Mullacre Rd, Manchester M22 8DA.",
+        body: "You have the right to request access, rectification, or erasure of your personal data at any time via WhatsApp or by writing to Muhammedalyasin2@gmail.com.",
       },
     ],
     termsSections: [
@@ -252,7 +252,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
         breadcrumb: "FAQ",
       },
       contact: {
-        eyebrow: "Manchester M22 8DA • 07361337726",
+        eyebrow: "Manchester M22 8DA • ALYASIN",
         title: "Vor-Ort-Besichtigung vereinbaren",
         description:
           "Sprechen Sie direkt mit unserer Bauleitung oder senden Sie Ihre Anfrage für ein verbindliches Festpreisangebot innerhalb von 48 Stunden.",
@@ -297,7 +297,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Verantwortliche Stelle",
-        body: "Diese Website wird von ALYASIN CONSTRUCTION LTD betrieben (Company No. 17464761, eingetragen in England und Wales, Mullacre Rd, Manchester M22 8DA, UK. Telefon: 07361337726).",
+        body: "Diese Website wird von ALYASIN CONSTRUCTION LTD betrieben (Company No. 17464761, eingetragen in England und Wales, Mullacre Rd, Manchester M22 8DA, UK. E-Mail: Muhammedalyasin2@gmail.com).",
       },
       {
         heading: "2. Erhobene Daten",
@@ -309,7 +309,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
       },
       {
         heading: "4. Ihre Rechte (UK GDPR)",
-        body: "Sie haben jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer Daten unter 07361337726.",
+        body: "Sie haben jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer Daten über Muhammedalyasin2@gmail.com.",
       },
     ],
     termsSections: [
@@ -393,7 +393,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
         breadcrumb: "FAQ",
       },
       contact: {
-        eyebrow: "Manchester M22 8DA • 07361337726",
+        eyebrow: "Manchester M22 8DA • ALYASIN",
         title: "Planifiez Votre Visite Technique",
         description:
           "Échangez avec notre direction technique ou envoyez votre demande pour recevoir un devis détaillé sous 48 heures.",
@@ -438,7 +438,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Responsable du Traitement",
-        body: "Ce site est exploité par ALYASIN CONSTRUCTION LTD (N° 17464761, enregistrée en Angleterre et au Pays de Galles, Mullacre Rd, Manchester M22 8DA, UK. Tél : 07361337726).",
+        body: "Ce site est exploité par ALYASIN CONSTRUCTION LTD (N° 17464761, enregistrée en Angleterre et au Pays de Galles, Mullacre Rd, Manchester M22 8DA, UK. E-Mail : Muhammedalyasin2@gmail.com).",
       },
       {
         heading: "2. Données Collectées",
@@ -450,7 +450,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
       },
       {
         heading: "4. Vos Droits (UK GDPR)",
-        body: "Vous pouvez demander l'accès, la rectification ou la suppression de vos données à tout moment au 07361337726.",
+        body: "Vous pouvez demander l'accès, la rectification ou la suppression de vos données à tout moment via Muhammedalyasin2@gmail.com.",
       },
     ],
     termsSections: [
@@ -534,7 +534,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
         breadcrumb: "الأسئلة الشائعة",
       },
       contact: {
-        eyebrow: "مانشستر M22 8DA • 07361337726",
+        eyebrow: "مانشستر M22 8DA • ALYASIN",
         title: "احجز معاينة معمارية في الموقع",
         description:
           "تحدث مباشرة مع مدير المشاريع أو أرسل تفاصيل مشروعك للحصول على عرض سعر مفصل وثابت خلال 48 ساعة.",
@@ -579,7 +579,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. بيانات مسؤول معالجة البيانات",
-        body: "يُدار هذا الموقع بواسطة شركة ALYASIN CONSTRUCTION LTD، شركة محدودة مسجلة في إنجلترا وويلز برقم 17464761، ومقرها المسجل في Mullacre Rd, Manchester M22 8DA, United Kingdom. الهاتف: 07361337726.",
+        body: "يُدار هذا الموقع بواسطة شركة ALYASIN CONSTRUCTION LTD، شركة محدودة مسجلة في إنجلترا وويلز برقم 17464761، ومقرها المسجل في Mullacre Rd, Manchester M22 8DA, United Kingdom. البريد: Muhammedalyasin2@gmail.com.",
       },
       {
         heading: "2. المعلومات التي نجمعها",
@@ -591,7 +591,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
       },
       {
         heading: "4. حقوقك بموجب UK GDPR",
-        body: "يحق لك طلب الاطلاع على بياناتك أو تعديلها أو حذفها في أي وقت عبر الاتصال على 07361337726.",
+        body: "يحق لك طلب الاطلاع على بياناتك أو تعديلها أو حذفها في أي وقت عبر البريد الإلكتروني Muhammedalyasin2@gmail.com.",
       },
     ],
     termsSections: [

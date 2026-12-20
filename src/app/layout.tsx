@@ -104,7 +104,6 @@ export default function RootLayout({
     legalName: COMPANY.legalName,
     taxID: COMPANY.companyNumber,
     url: SITE_URL,
-    telephone: COMPANY.phoneFormatted,
     email: COMPANY.email,
     image: `${SITE_URL}/media/images/extension-finished-luxury-exterior-45.jpeg`,
     address: {

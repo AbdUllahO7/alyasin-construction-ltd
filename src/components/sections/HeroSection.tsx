@@ -107,7 +107,7 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-white/85 px-5 py-3.5 text-sm font-mono text-[#0a192f] shadow-sm hover:border-[#25D366] hover:text-[#15803d] transition-colors"
             >
               <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
-              {COMPANY.phone}
+              <span>{t.nav.callPrefix === "اتصل" ? "تواصل عبر واتساب" : "WhatsApp"}</span>
             </a>
           </motion.div>
         </div>

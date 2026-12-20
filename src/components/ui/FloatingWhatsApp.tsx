@@ -35,7 +35,7 @@ export function FloatingWhatsApp() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${copy.label} ${COMPANY.phone}`}
+      aria-label={copy.label}
       initial={{ opacity: 0, scale: 0.85, y: 16 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
       transition={{ duration: 0.45, delay: 0.5 }}

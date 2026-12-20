@@ -414,7 +414,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "How do I request a site visit and quotation?",
           answer:
-            "Call us directly on 07361337726 or submit the project enquiry form on our Contact page. We arrange on-site surveys within 48 hours across Greater Manchester.",
+            "Message us directly via WhatsApp or submit the project enquiry form on our Contact page. We arrange on-site surveys within 48 hours across Greater Manchester.",
         },
       ],
     },
@@ -732,7 +732,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "Wie vereinbare ich eine Besichtigung und ein Angebot?",
           answer:
-            "Rufen Sie uns direkt unter 07361337726 an oder nutzen Sie das Kontaktformular. Vor-Ort-Termine erfolgen innerhalb von 48 Stunden.",
+            "Schreiben Sie uns direkt per WhatsApp oder nutzen Sie das Kontaktformular. Vor-Ort-Termine erfolgen innerhalb von 48 Stunden.",
         },
       ],
     },
@@ -1049,7 +1049,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "Comment demander une visite et un devis ?",
           answer:
-            "Appelez-nous directement au 07361337726 ou utilisez notre formulaire de contact. Nous planifions une visite sur site sous 48 heures.",
+            "Contactez-nous directement sur WhatsApp ou utilisez notre formulaire de contact. Nous planifions une visite sur site sous 48 heures.",
         },
       ],
     },
@@ -1366,7 +1366,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "كيف يمكنني طلب معاينة وعرض سعر؟",
           answer:
-            "اتصل بنا مباشرة على 07361337726 أو أرسل نموذج الطلب في صفحة التواصل، وسنرتب زيارة ميدانية خلال 48 ساعة.",
+            "تواصل معنا مباشرة عبر زر واتساب أو أرسل نموذج الطلب في صفحة التواصل، وسنرتب زيارة ميدانية خلال 48 ساعة.",
         },
       ],
     },

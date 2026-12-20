@@ -35,7 +35,7 @@ export function Footer() {
               className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#d4a253] to-[#e27d2d] px-7 py-4 text-sm font-semibold text-[#070709] shadow-lg hover:brightness-110 transition-all"
             >
               <FaWhatsapp className="h-4 w-4" />
-              WhatsApp: {COMPANY.phone}
+              <span>{t.nav.callPrefix === "اتصل" ? "تواصل عبر واتساب" : "Chat on WhatsApp"}</span>
             </a>
             <Link
               href="/contact"
@@ -140,9 +140,9 @@ export function Footer() {
                   href={COMPANY.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-mono hover:text-[#25D366] transition-colors"
+                  className="hover:text-[#25D366] transition-colors"
                 >
-                  {COMPANY.phone}
+                  {t.nav.callPrefix === "اتصل" ? "راسلنا على واتساب" : "Chat on WhatsApp"}
                 </a>
               </li>
               <li className="flex items-center gap-3">

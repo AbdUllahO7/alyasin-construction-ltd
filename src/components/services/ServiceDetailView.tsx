@@ -144,7 +144,15 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                     className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#0a192f] hover:brightness-110 transition-all"
                   >
                     <FaWhatsapp className="h-5 w-5" />
-                    WhatsApp {COMPANY.phone}
+                    <span>
+                      {locale === "ar"
+                        ? "تواصل عبر واتساب"
+                        : locale === "de"
+                        ? "Per WhatsApp anfragen"
+                        : locale === "fr"
+                        ? "Contacter sur WhatsApp"
+                        : "Chat on WhatsApp"}
+                    </span>
                   </a>
                   <Link
                     href="/contact"
