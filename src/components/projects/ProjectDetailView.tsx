@@ -140,12 +140,12 @@ export function ProjectDetailView({
         breadcrumb={title}
       />
 
-      <section className="bg-[#070709] py-20">
+      <section className="bg-[#f7f5f0] text-[#0a192f] py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-white/60 hover:text-[#d4a253] transition-colors"
+              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#475569] hover:text-[#c98a1e] transition-colors"
             >
               <ArrowLeft className="h-4 w-4" />
               {copy.back}
@@ -155,7 +155,7 @@ export function ProjectDetailView({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Gallery & Overview */}
             <div className="lg:col-span-7 space-y-8">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-white/10">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#0a192f]/10 shadow-lg">
                 <Image
                   src={project.coverImage}
                   alt={title}
@@ -166,7 +166,7 @@ export function ProjectDetailView({
               </div>
 
               <div>
-                <h2 className="font-display text-2xl sm:text-3xl font-bold text-white mb-5">
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0a192f] mb-5">
                   {copy.galleryHeading}
                 </h2>
                 <div
@@ -178,7 +178,7 @@ export function ProjectDetailView({
                       key={img}
                       href={img}
                       data-sub-html={`<h4>${title}</h4><p>${project.location}</p>`}
-                      className="proj-lg-item group relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 block"
+                      className="proj-lg-item group relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#0a192f]/10 block shadow-sm"
                     >
                       <Image
                         src={img}
@@ -186,7 +186,7 @@ export function ProjectDetailView({
                         fill
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
-                      <span className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full glass-panel text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                      <span className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-[#0a192f]/85 text-white opacity-0 group-hover:opacity-100 transition-opacity">
                         <Expand className="h-3.5 w-3.5" />
                       </span>
                     </a>
@@ -197,37 +197,37 @@ export function ProjectDetailView({
 
             {/* Right Specs Sidebar */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="rounded-3xl glass-panel p-8 space-y-6">
-                <h3 className="font-display text-xl font-bold text-white">
+              <div className="rounded-3xl bg-white border border-[#0a192f]/10 p-8 space-y-6 shadow-[0_20px_50px_rgba(10,25,47,0.07)]">
+                <h3 className="font-display text-xl font-bold text-[#0a192f]">
                   {copy.specsHeading}
                 </h3>
 
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
-                    <MapPin className="h-4 w-4 text-[#d4a253] mb-2" />
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/50">
+                  <div className="rounded-2xl bg-[#f7f5f0] p-4 border border-[#0a192f]/10">
+                    <MapPin className="h-4 w-4 text-[#c98a1e] mb-2" />
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#64748b]">
                       {copy.locationLabel}
                     </p>
-                    <p className="font-display text-sm font-bold text-white mt-0.5">
+                    <p className="font-display text-sm font-bold text-[#0a192f] mt-0.5">
                       {project.location}
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
-                    <Calendar className="h-4 w-4 text-[#d4a253] mb-2" />
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/50">
+                  <div className="rounded-2xl bg-[#f7f5f0] p-4 border border-[#0a192f]/10">
+                    <Calendar className="h-4 w-4 text-[#c98a1e] mb-2" />
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#64748b]">
                       {copy.yearLabel}
                     </p>
-                    <p className="font-display text-sm font-bold text-white mt-0.5">
+                    <p className="font-display text-sm font-bold text-[#0a192f] mt-0.5">
                       {project.year}
                     </p>
                   </div>
                 </div>
 
-                <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
-                  <p className="font-mono text-[10px] uppercase tracking-wider text-[#d4a253]">
+                <div className="rounded-2xl bg-[#f7f5f0] p-4 border border-[#0a192f]/10">
+                  <p className="font-mono text-[10px] uppercase tracking-wider text-[#c98a1e] font-semibold">
                     {copy.scopeLabel}
                   </p>
-                  <p className="mt-1.5 text-sm font-medium text-white/85">
+                  <p className="mt-1.5 text-sm font-medium text-[#0a192f]">
                     {scope}
                   </p>
                 </div>
@@ -236,18 +236,18 @@ export function ProjectDetailView({
                   {copy.standards.map((st) => (
                     <li
                       key={st}
-                      className="flex items-start gap-3 text-sm text-white/80"
+                      className="flex items-start gap-3 text-sm text-[#334155]"
                     >
-                      <CheckCircle2 className="h-4 w-4 text-[#d4a253] shrink-0 mt-1" />
+                      <CheckCircle2 className="h-4 w-4 text-[#e5a93c] shrink-0 mt-1" />
                       <span>{st}</span>
                     </li>
                   ))}
                 </ul>
 
-                <div className="flex items-center gap-3 rounded-2xl bg-[#d4a253]/10 border border-[#d4a253]/30 p-4">
-                  <ShieldCheck className="h-5 w-5 text-[#d4a253] shrink-0" />
+                <div className="flex items-center gap-3 rounded-2xl bg-[#0a192f] border border-[#e5a93c]/30 p-4 text-white">
+                  <ShieldCheck className="h-5 w-5 text-[#e5a93c] shrink-0" />
                   <div>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#d4a253]">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#e5a93c]">
                       {copy.warrantyLabel}
                     </p>
                     <p className="text-xs font-semibold text-white">
@@ -263,14 +263,14 @@ export function ProjectDetailView({
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#070709] hover:brightness-110 transition-all"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#0a192f] hover:brightness-110 transition-all"
                   >
                     <FaWhatsapp className="h-5 w-5" />
                     {copy.whatsappBtn}
                   </a>
                   <Link
                     href="/contact"
-                    className="flex w-full items-center justify-center gap-2 rounded-full border border-white/20 py-4 text-sm font-medium text-white hover:border-[#d4a253] transition-colors"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-[#0a192f] py-4 text-sm font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-colors"
                   >
                     {copy.quoteBtn}
                     <ArrowUpRight className="h-4 w-4" />
@@ -279,8 +279,8 @@ export function ProjectDetailView({
               </div>
 
               {/* Related Projects */}
-              <div className="rounded-3xl border border-white/10 bg-[#111216] p-6">
-                <p className="font-mono text-xs uppercase tracking-widest text-[#d4a253] mb-4">
+              <div className="rounded-3xl border border-[#0a192f]/10 bg-white p-6 shadow-sm">
+                <p className="font-mono text-xs uppercase tracking-widest text-[#c98a1e] font-semibold mb-4">
                   {copy.moreProjects}
                 </p>
                 <div className="space-y-3">
@@ -291,7 +291,7 @@ export function ProjectDetailView({
                       <Link
                         key={rel.id}
                         href={`/projects/${rel.id}`}
-                        className="flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] px-4 py-3 text-sm text-white/80 hover:border-[#d4a253]/50 hover:text-[#d4a253] transition-colors"
+                        className="flex items-center justify-between rounded-xl border border-[#0a192f]/10 bg-[#f7f5f0] px-4 py-3 text-sm text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors"
                       >
                         <span>{relTr?.title ?? rel.title}</span>
                         <ArrowUpRight className="h-4 w-4 shrink-0" />

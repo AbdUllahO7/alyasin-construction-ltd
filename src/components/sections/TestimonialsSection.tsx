@@ -15,14 +15,14 @@ export function TestimonialsSection() {
   const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
 
   return (
-    <section className="relative bg-[#070709] py-24 sm:py-32 overflow-hidden">
+    <section className="relative bg-[#f7f5f0] text-[#0a192f] py-24 sm:py-32 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#d4a253]">
+            <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#c98a1e] font-semibold">
               {t.testimonials.eyebrow}
             </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
+            <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#0a192f]">
               {t.testimonials.heading}
             </h2>
           </div>
@@ -32,7 +32,7 @@ export function TestimonialsSection() {
               type="button"
               onClick={scrollPrev}
               aria-label="Previous testimonial"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white hover:border-[#d4a253] hover:text-[#d4a253] transition-colors cursor-pointer"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#0a192f]/15 bg-white text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors cursor-pointer shadow-sm"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -40,7 +40,7 @@ export function TestimonialsSection() {
               type="button"
               onClick={scrollNext}
               aria-label="Next testimonial"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white hover:border-[#d4a253] hover:text-[#d4a253] transition-colors cursor-pointer"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#0a192f]/15 bg-white text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors cursor-pointer shadow-sm"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -56,27 +56,27 @@ export function TestimonialsSection() {
                 key={item.name}
                 className="min-w-0 flex-[0_0_100%] md:flex-[0_0_50%] lg:flex-[0_0_33.333%] pl-6"
               >
-                <div className="h-full rounded-3xl glass-panel p-8 flex flex-col justify-between">
+                <div className="h-full rounded-3xl bg-white border border-[#0a192f]/10 p-8 flex flex-col justify-between shadow-[0_12px_35px_rgba(10,25,47,0.06)]">
                   <div>
                     <div className="flex items-center justify-between mb-6">
-                      <div className="flex items-center gap-1 text-[#d4a253]">
+                      <div className="flex items-center gap-1 text-[#e5a93c]">
                         {Array.from({ length: item.rating }).map((_, i) => (
-                          <Star key={i} className="h-4 w-4 fill-[#d4a253]" />
+                          <Star key={i} className="h-4 w-4 fill-[#e5a93c]" />
                         ))}
                       </div>
-                      <Quote className="h-6 w-6 text-white/15" />
+                      <Quote className="h-6 w-6 text-[#0a192f]/15" />
                     </div>
-                    <p className="text-sm leading-relaxed text-white/80">
+                    <p className="text-sm leading-relaxed text-[#334155]">
                       &ldquo;{tr?.quote ?? item.quote}&rdquo;
                     </p>
                   </div>
 
-                  <div className="mt-8 pt-5 border-t border-white/10">
-                    <p className="font-display text-base font-bold text-white">
+                  <div className="mt-8 pt-5 border-t border-[#0a192f]/10">
+                    <p className="font-display text-base font-bold text-[#0a192f]">
                       {item.name}
                     </p>
-                    <p className="text-xs text-[#d4a253] mt-0.5">{tr?.project ?? item.project}</p>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/45 mt-1">
+                    <p className="text-xs text-[#c98a1e] font-medium mt-0.5">{tr?.project ?? item.project}</p>
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#64748b] mt-1">
                       {item.location}
                     </p>
                   </div>

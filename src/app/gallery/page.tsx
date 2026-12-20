@@ -19,7 +19,7 @@ export default function GalleryPage() {
         description="Filter by trade discipline, scroll infinitely, and open any photograph in our fullscreen zoomable LightGallery viewer with swipe and keyboard navigation."
         breadcrumb="Gallery"
       />
-      <section className="bg-[#070709] py-16 sm:py-24">
+      <section className="bg-[#f7f5f0] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <MasonryGallery />
         </div>

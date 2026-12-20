@@ -41,7 +41,7 @@ export function FloatingWhatsApp() {
       transition={{ duration: 0.45, delay: 0.5 }}
       whileHover={{ y: -3, scale: 1.03 }}
       className={cn(
-        "fixed bottom-6 z-50 group flex items-center gap-3 rounded-full border border-[#d4a253]/40 bg-[#0b0c10]/90 backdrop-blur-xl px-4 py-3 text-white shadow-[0_14px_40px_rgba(0,0,0,0.65)] hover:border-[#25D366]/70 transition-colors",
+        "fixed bottom-6 z-50 group flex items-center gap-3 rounded-full border border-[#e5a93c]/50 bg-[#0a192f] backdrop-blur-xl px-4 py-3 text-white shadow-[0_14px_40px_rgba(10,25,47,0.35)] hover:border-[#25D366] transition-colors",
         isRtl ? "left-6" : "right-6"
       )}
     >

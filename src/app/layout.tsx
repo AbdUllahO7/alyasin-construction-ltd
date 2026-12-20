@@ -129,7 +129,7 @@ export default function RootLayout({
       lang="en-GB"
       className={`${syne.variable} ${jakarta.variable} ${jetbrains.variable} ${cairo.variable}`}
     >
-      <body className="bg-[#070709] text-[#f6f5f1] antialiased selection:bg-[#d4a253]/30">
+      <body className="bg-[#f7f5f0] text-[#0a192f] antialiased selection:bg-[#e5a93c]/30">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

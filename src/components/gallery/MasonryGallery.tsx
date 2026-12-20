@@ -91,8 +91,8 @@ export function MasonryGallery() {
                 className={cn(
                   "rounded-full px-4 py-2 text-xs font-medium uppercase tracking-wider transition-all cursor-pointer",
                   category === cat
-                    ? "bg-gradient-to-r from-[#d4a253] to-[#e27d2d] text-[#070709] font-semibold"
-                    : "border border-white/15 bg-white/[0.03] text-white/75 hover:border-white/35 hover:text-white"
+                    ? "bg-[#0a192f] text-[#e5a93c] font-semibold"
+                    : "border border-[#0a192f]/15 bg-white text-[#0a192f]/75 hover:border-[#e5a93c] hover:text-[#0a192f]"
                 )}
               >
                 {p.mediaCategories[cat]} ({count})
@@ -101,7 +101,7 @@ export function MasonryGallery() {
           })}
         </div>
 
-        <p className="font-mono text-xs text-white/50">
+        <p className="font-mono text-xs text-[#475569]">
           {p.galleryUi.showing} {visibleItems.length} {p.galleryUi.of} {filtered.length} {p.galleryUi.photosLabel}
         </p>
       </div>
@@ -120,7 +120,7 @@ export function MasonryGallery() {
             key={item.id}
             href={item.src}
             data-sub-html={`<h4>${title}</h4><p>${item.location} — ${caption}</p>`}
-            className="lg-item group relative block break-inside-avoid overflow-hidden rounded-3xl border border-white/10 bg-[#111216] transition-all hover:border-[#d4a253]/55"
+            className="lg-item group relative block break-inside-avoid overflow-hidden rounded-3xl border border-[#0a192f]/10 bg-white shadow-md transition-all hover:border-[#e5a93c]"
           >
             <div className="relative w-full overflow-hidden">
               <Image
@@ -165,7 +165,7 @@ export function MasonryGallery() {
             onClick={() =>
               setVisibleCount((prev) => Math.min(prev + BATCH_SIZE, filtered.length))
             }
-            className="rounded-full border border-white/20 bg-white/[0.04] px-7 py-3 text-xs font-mono uppercase tracking-wider text-white hover:border-[#d4a253] cursor-pointer"
+            className="rounded-full bg-[#0a192f] px-7 py-3 text-xs font-mono uppercase tracking-wider text-[#e5a93c] hover:bg-[#13294b] cursor-pointer"
           >
             {p.galleryUi.loadMore} ({filtered.length - visibleCount} {p.galleryUi.remaining})
           </button>

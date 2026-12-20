@@ -14,7 +14,7 @@ export function BeforeAfterSection() {
   const currentTr = locale !== "en" ? BEFORE_AFTER_I18N[locale]?.[current.id] : undefined;
 
   return (
-    <section className="relative bg-[#f6f5f1] text-[#070709] py-24 sm:py-32 overflow-hidden">
+    <section className="relative bg-white text-[#0a192f] py-24 sm:py-32 overflow-hidden border-y border-[#0a192f]/10">
       <div className="pointer-events-none absolute inset-0 bg-architectural-grid-light opacity-60" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -45,8 +45,8 @@ export function BeforeAfterSection() {
                 className={cn(
                   "w-full text-left rounded-2xl p-5 border transition-all cursor-pointer",
                   activeIdx === idx
-                    ? "bg-[#070709] text-white border-[#070709] shadow-xl"
-                    : "bg-white text-[#070709] border-[#070709]/10 hover:border-[#d4a253]"
+                    ? "bg-[#0a192f] text-white border-[#0a192f] shadow-xl"
+                    : "bg-[#f7f5f0] text-[#0a192f] border-[#0a192f]/10 hover:border-[#e5a93c]"
                 )}
               >
                 <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#d4a253]">

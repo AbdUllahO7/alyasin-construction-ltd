@@ -29,14 +29,14 @@ export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
   const items = limit && category === "All" ? filtered.slice(0, limit) : filtered;
 
   return (
-    <section id="videos" className="relative bg-[#070709] py-24 sm:py-32">
+    <section id="videos" className="relative bg-[#f7f5f0] text-[#0a192f] py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#d4a253]">
+            <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#c98a1e] font-semibold">
               {t.videos.eyebrow}
             </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
+            <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#0a192f]">
               {t.videos.heading}
             </h2>
           </div>
@@ -50,8 +50,8 @@ export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
                 className={cn(
                   "rounded-full px-4 py-2 text-xs font-medium uppercase tracking-wider transition-all cursor-pointer",
                   category === cat
-                    ? "bg-[#d4a253] text-[#070709] font-semibold"
-                    : "border border-white/15 bg-white/[0.03] text-white/70 hover:text-white"
+                    ? "bg-[#0a192f] text-[#e5a93c] font-semibold"
+                    : "border border-[#0a192f]/15 bg-white text-[#0a192f]/75 hover:border-[#e5a93c] hover:text-[#0a192f]"
                 )}
               >
                 {p.mediaCategories[cat]}
@@ -74,7 +74,7 @@ export function VideoShowcaseSection({ limit = 6 }: { limit?: number }) {
           <div className="mt-12 text-center">
             <Link
               href="/videos"
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.04] px-7 py-4 text-sm font-medium text-white hover:border-[#d4a253] hover:text-[#d4a253] transition-colors"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0a192f] px-7 py-4 text-sm font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-colors shadow-md"
             >
               {t.videos.watchAll}
               <ArrowUpRight className="h-4 w-4" />

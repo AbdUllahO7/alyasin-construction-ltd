@@ -18,11 +18,11 @@ export function LegalPageView({ type }: { type: "privacy" | "terms" }) {
         breadcrumb={pageMeta.breadcrumb}
       />
 
-      <section className="bg-[#070709] py-20">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10 text-sm leading-relaxed text-white/75">
+      <section className="bg-white text-[#0a192f] py-20">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10 text-sm leading-relaxed text-[#334155]">
           {sections.map((sec) => (
             <div key={sec.heading}>
-              <h2 className="font-display text-2xl font-bold text-white mb-3">
+              <h2 className="font-display text-2xl font-bold text-[#0a192f] mb-3">
                 {sec.heading}
               </h2>
               <p>{sec.body}</p>

@@ -11,11 +11,11 @@ export function Footer() {
   const { t, locale } = useLanguage();
 
   return (
-    <footer className="relative border-t border-white/10 bg-[#050507] text-white overflow-hidden">
+    <footer className="relative border-t border-[#0a192f]/15 bg-[#081424] text-white overflow-hidden">
       <div className="pointer-events-none absolute inset-0 bg-architectural-grid opacity-40" />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-12">
         {/* Top CTA Banner */}
-        <div className="mb-16 rounded-3xl border border-white/10 bg-gradient-to-br from-[#121318] via-[#0c0d11] to-[#17140f] p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+        <div className="mb-16 rounded-3xl border border-[#e5a93c]/25 bg-[#0d1f3a] p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#d4a253]">
               {t.footer.ctaEyebrow}

@@ -45,12 +45,12 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
         breadcrumb={title}
       />
 
-      <section className="bg-[#070709] py-20">
+      <section className="bg-[#f7f5f0] text-[#0a192f] py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-white/60 hover:text-[#d4a253] transition-colors"
+              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#475569] hover:text-[#c98a1e] transition-colors"
             >
               <ArrowLeft className="h-4 w-4" />
               {p.serviceDetail.backToServices}
@@ -60,7 +60,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Content */}
             <div className="lg:col-span-7 space-y-8">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-white/10">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#0a192f]/10 shadow-lg">
                 <Image
                   src={service.heroImage}
                   alt={title}
@@ -71,10 +71,10 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
               </div>
 
               <div className="space-y-4">
-                <h2 className="font-display text-2xl sm:text-3xl font-bold text-white">
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0a192f]">
                   {p.serviceDetail.scopeHeading}
                 </h2>
-                <p className="text-base leading-relaxed text-white/75">
+                <p className="text-base leading-relaxed text-[#334155]">
                   {overview}
                 </p>
               </div>
@@ -84,7 +84,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                 {service.galleryImages.map((img, i) => (
                   <div
                     key={img}
-                    className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10"
+                    className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#0a192f]/10 shadow-sm"
                   >
                     <Image
                       src={img}
@@ -99,38 +99,38 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
 
             {/* Right Specification Card */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="rounded-3xl glass-panel p-8 space-y-6">
-                <h3 className="font-display text-xl font-bold text-white">
+              <div className="rounded-3xl bg-white border border-[#0a192f]/10 p-8 space-y-6 shadow-[0_20px_50px_rgba(10,25,47,0.07)]">
+                <h3 className="font-display text-xl font-bold text-[#0a192f]">
                   {p.serviceDetail.deliverablesHeading}
                 </h3>
                 <ul className="space-y-3.5">
                   {deliverables.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-3 text-sm text-white/80"
+                      className="flex items-start gap-3 text-sm text-[#334155]"
                     >
-                      <CheckCircle2 className="h-4 w-4 text-[#d4a253] shrink-0 mt-1" />
+                      <CheckCircle2 className="h-4 w-4 text-[#e5a93c] shrink-0 mt-1" />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
 
-                <div className="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
-                  <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
-                    <Clock className="h-4 w-4 text-[#d4a253] mb-2" />
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/50">
+                <div className="grid grid-cols-2 gap-4 pt-4 border-t border-[#0a192f]/10">
+                  <div className="rounded-2xl bg-[#f7f5f0] p-4 border border-[#0a192f]/10">
+                    <Clock className="h-4 w-4 text-[#c98a1e] mb-2" />
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#64748b]">
                       {p.serviceDetail.timelineLabel}
                     </p>
-                    <p className="font-display text-sm font-bold text-white mt-0.5">
+                    <p className="font-display text-sm font-bold text-[#0a192f] mt-0.5">
                       {timeline}
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-white/[0.03] p-4 border border-white/10">
-                    <ShieldCheck className="h-4 w-4 text-[#d4a253] mb-2" />
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/50">
+                  <div className="rounded-2xl bg-[#f7f5f0] p-4 border border-[#0a192f]/10">
+                    <ShieldCheck className="h-4 w-4 text-[#c98a1e] mb-2" />
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#64748b]">
                       {p.serviceDetail.warrantyLabel}
                     </p>
-                    <p className="font-display text-sm font-bold text-white mt-0.5">
+                    <p className="font-display text-sm font-bold text-[#0a192f] mt-0.5">
                       {guarantee}
                     </p>
                   </div>
@@ -141,14 +141,14 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                     href={COMPANY.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#070709] hover:brightness-110 transition-all"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#25D366] to-[#1da851] py-4 text-sm font-semibold text-[#0a192f] hover:brightness-110 transition-all"
                   >
                     <FaWhatsapp className="h-5 w-5" />
                     WhatsApp {COMPANY.phone}
                   </a>
                   <Link
                     href="/contact"
-                    className="flex w-full items-center justify-center gap-2 rounded-full border border-white/20 py-4 text-sm font-medium text-white hover:border-[#d4a253] transition-colors"
+                    className="flex w-full items-center justify-center gap-2 rounded-full bg-[#0a192f] py-4 text-sm font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-colors"
                   >
                     {p.serviceDetail.requestQuote}
                     <ArrowUpRight className="h-4 w-4" />
@@ -157,8 +157,8 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
               </div>
 
               {/* Related Services */}
-              <div className="rounded-3xl border border-white/10 bg-[#111216] p-6">
-                <p className="font-mono text-xs uppercase tracking-widest text-[#d4a253] mb-4">
+              <div className="rounded-3xl border border-[#0a192f]/10 bg-white p-6 shadow-sm">
+                <p className="font-mono text-xs uppercase tracking-widest text-[#c98a1e] font-semibold mb-4">
                   {p.serviceDetail.relatedHeading}
                 </p>
                 <div className="space-y-3">
@@ -166,7 +166,7 @@ export function ServiceDetailView({ service, related }: ServiceDetailViewProps) 
                     <Link
                       key={rel.slug}
                       href={`/services/${rel.slug}`}
-                      className="flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] px-4 py-3 text-sm text-white/80 hover:border-[#d4a253]/50 hover:text-[#d4a253] transition-colors"
+                      className="flex items-center justify-between rounded-xl border border-[#0a192f]/10 bg-[#f7f5f0] px-4 py-3 text-sm text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors"
                     >
                       <span>{t.services.items[rel.slug]?.title ?? rel.title}</span>
                       <ArrowUpRight className="h-4 w-4" />

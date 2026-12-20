@@ -21,7 +21,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="relative bg-[#f6f5f1] text-[#070709] py-24 sm:py-32 overflow-hidden"
+      className="relative bg-white text-[#0a192f] py-24 sm:py-32 overflow-hidden border-t border-[#0a192f]/10"
     >
       <div className="pointer-events-none absolute inset-0 bg-architectural-grid-light opacity-70" />
 
@@ -60,7 +60,7 @@ export function AboutSection() {
             </div>
 
             {/* Floating 3D + Certificate Card */}
-            <div className="mt-6 sm:mt-0 sm:absolute sm:-bottom-10 sm:-right-6 w-full sm:w-72 rounded-2xl bg-[#070709] text-white p-5 shadow-2xl border border-white/10">
+            <div className="mt-6 sm:mt-0 sm:absolute sm:-bottom-10 sm:-right-6 w-full sm:w-72 rounded-2xl bg-[#0a192f] text-white p-5 shadow-2xl border border-[#e5a93c]/30">
               <div className="flex items-center gap-4">
                 <div className="h-16 w-16 shrink-0 rounded-xl bg-[#121318] overflow-hidden">
                   <BlueprintStructureScene />

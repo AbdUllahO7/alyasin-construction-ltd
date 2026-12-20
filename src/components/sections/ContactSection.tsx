@@ -67,19 +67,19 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="relative bg-[#070709] py-24 sm:py-32">
+    <section id="contact" className="relative bg-[#f7f5f0] text-[#0a192f] py-24 sm:py-32 border-t border-[#0a192f]/10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Left Info + Google Maps */}
           <div className="lg:col-span-5 space-y-8">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#d4a253]">
+              <p className="font-mono text-xs uppercase tracking-[0.25em] text-[#c98a1e] font-semibold">
                 {t.contact.eyebrow}
               </p>
-              <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
+              <h2 className="mt-3 font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#0a192f]">
                 {t.contact.heading}
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-white/65">
+              <p className="mt-4 text-sm leading-relaxed text-[#475569]">
                 {t.contact.intro}
               </p>
             </div>
@@ -89,16 +89,16 @@ export function ContactSection() {
                 href={COMPANY.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5 hover:border-[#25D366]/60 transition-colors"
+                className="flex items-center gap-4 rounded-2xl border border-[#0a192f]/10 bg-white p-5 hover:border-[#25D366] transition-colors shadow-sm"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#25D366]/15 text-[#25D366]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#25D366]/15 text-[#15803d]">
                   <FaWhatsapp className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-[#64748b]">
                     WhatsApp
                   </p>
-                  <p className="font-display text-lg font-bold text-white">
+                  <p className="font-display text-lg font-bold text-[#0a192f]">
                     {COMPANY.phone}
                   </p>
                 </div>
@@ -106,54 +106,54 @@ export function ContactSection() {
 
               <a
                 href={`mailto:${COMPANY.email}`}
-                className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5 hover:border-[#d4a253]/60 transition-colors"
+                className="flex items-center gap-4 rounded-2xl border border-[#0a192f]/10 bg-white p-5 hover:border-[#e5a93c] transition-colors shadow-sm"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a253]/15 text-[#d4a253]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#0a192f] text-[#e5a93c]">
                   <Mail className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-[#64748b]">
                     Email
                   </p>
-                  <p className="text-sm font-medium text-white break-all">
+                  <p className="text-sm font-semibold text-[#0a192f] break-all">
                     {COMPANY.email}
                   </p>
                 </div>
               </a>
 
-              <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a253]/15 text-[#d4a253]">
+              <div className="flex items-center gap-4 rounded-2xl border border-[#0a192f]/10 bg-white p-5 shadow-sm">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#0a192f] text-[#e5a93c]">
                   <MapPin className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-[#64748b]">
                     {t.contact.officeLabel}
                   </p>
-                  <p className="text-sm font-medium text-white">
+                  <p className="text-sm font-medium text-[#0a192f]">
                     {COMPANY.address.full}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#121318] p-5">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a253]/15 text-[#d4a253]">
+              <div className="flex items-center gap-4 rounded-2xl border border-[#0a192f]/10 bg-white p-5 shadow-sm">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#0a192f] text-[#e5a93c]">
                   <Clock className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-[#64748b]">
                     {t.contact.hoursLabel}
                   </p>
-                  <p className="text-sm font-medium text-white">{COMPANY.hours}</p>
+                  <p className="text-sm font-medium text-[#0a192f]">{COMPANY.hours}</p>
                 </div>
               </div>
             </div>
 
             {/* Embedded Google Map for Mullacre Rd, Manchester M22 8DA */}
-            <div className="overflow-hidden rounded-3xl border border-white/10 h-60 bg-[#121318]">
+            <div className="overflow-hidden rounded-3xl border border-[#0a192f]/10 h-60 bg-white shadow-sm">
               <iframe
                 title="ALYASIN CONSTRUCTION LTD Location - Mullacre Rd, Manchester M22 8DA"
                 src="https://www.google.com/maps?q=Mullacre+Rd,+Manchester+M22+8DA,+UK&output=embed"
-                className="h-full w-full border-0 grayscale contrast-125 invert-[0.9] hue-rotate-180"
+                className="h-full w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
@@ -162,14 +162,14 @@ export function ContactSection() {
 
           {/* Right Form */}
           <div className="lg:col-span-7">
-            <div className="rounded-3xl glass-panel p-8 sm:p-10">
+            <div className="rounded-3xl bg-white border border-[#0a192f]/10 p-8 sm:p-10 shadow-[0_20px_60px_rgba(10,25,47,0.08)]">
               {submitted ? (
                 <div className="py-12 text-center space-y-5">
-                  <CheckCircle2 className="mx-auto h-14 w-14 text-[#d4a253]" />
-                  <h3 className="font-display text-2xl font-bold text-white">
+                  <CheckCircle2 className="mx-auto h-14 w-14 text-[#e5a93c]" />
+                  <h3 className="font-display text-2xl font-bold text-[#0a192f]">
                     {t.contact.successTitle}
                   </h3>
-                  <p className="max-w-md mx-auto text-sm text-white/70">
+                  <p className="max-w-md mx-auto text-sm text-[#475569]">
                     {t.contact.successBody}
                   </p>
 
@@ -178,16 +178,16 @@ export function ContactSection() {
                       href={whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-xs font-semibold text-[#070709] hover:brightness-110 transition-all"
+                      className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-xs font-semibold text-[#0a192f] hover:brightness-110 transition-all"
                     >
                       <FaWhatsapp className="h-4 w-4" />
                       WhatsApp: {COMPANY.phone}
                     </a>
                     <a
                       href={mailtoUrl}
-                      className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-xs font-medium text-white hover:border-[#d4a253] transition-colors"
+                      className="inline-flex items-center gap-2 rounded-full border border-[#0a192f]/20 px-6 py-3 text-xs font-medium text-[#0a192f] hover:border-[#e5a93c] transition-colors"
                     >
-                      <Mail className="h-4 w-4 text-[#d4a253]" />
+                      <Mail className="h-4 w-4 text-[#c98a1e]" />
                       {COMPANY.email}
                     </a>
                   </div>
@@ -195,7 +195,7 @@ export function ContactSection() {
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="mt-4 rounded-full border border-white/20 px-6 py-2.5 text-xs uppercase tracking-wider text-white/75 hover:border-[#d4a253] cursor-pointer"
+                    className="mt-4 rounded-full border border-[#0a192f]/20 px-6 py-2.5 text-xs uppercase tracking-wider text-[#0a192f] hover:border-[#e5a93c] cursor-pointer"
                   >
                     {t.contact.submitAnother}
                   </button>
@@ -203,23 +203,23 @@ export function ContactSection() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
-                    <h3 className="font-display text-2xl font-bold text-white">
+                    <h3 className="font-display text-2xl font-bold text-[#0a192f]">
                       {t.contact.formTitle}
                     </h3>
-                    <p className="mt-1 text-xs text-white/55">
+                    <p className="mt-1 text-xs text-[#64748b]">
                       {t.contact.formSubtitle}
                     </p>
                   </div>
 
                   {error && (
-                    <div className="rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-xs text-red-200">
+                    <div className="rounded-xl border border-red-500/40 bg-red-50 px-4 py-3 text-xs text-red-700">
                       {error}
                     </div>
                   )}
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
-                      <label htmlFor="name" className="block font-mono text-[11px] uppercase tracking-wider text-white/65 mb-2">
+                      <label htmlFor="name" className="block font-mono text-[11px] uppercase tracking-wider text-[#334155] mb-2">
                         {t.contact.nameLabel}
                       </label>
                       <input
@@ -228,11 +228,11 @@ export function ContactSection() {
                         type="text"
                         required
                         placeholder="e.g. David Williams"
-                        className="w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white placeholder:text-white/30 focus:border-[#d4a253] focus:outline-none"
+                        className="w-full rounded-xl border border-[#0a192f]/15 bg-[#f7f5f0] px-4 py-3.5 text-sm text-[#0a192f] placeholder:text-[#94a3b8] focus:border-[#e5a93c] focus:bg-white focus:outline-none"
                       />
                     </div>
                     <div>
-                      <label htmlFor="phone" className="block font-mono text-[11px] uppercase tracking-wider text-white/65 mb-2">
+                      <label htmlFor="phone" className="block font-mono text-[11px] uppercase tracking-wider text-[#334155] mb-2">
                         {t.contact.phoneLabel}
                       </label>
                       <input
@@ -241,14 +241,14 @@ export function ContactSection() {
                         type="tel"
                         required
                         placeholder="07XXX XXXXXX"
-                        className="w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white placeholder:text-white/30 focus:border-[#d4a253] focus:outline-none"
+                        className="w-full rounded-xl border border-[#0a192f]/15 bg-[#f7f5f0] px-4 py-3.5 text-sm text-[#0a192f] placeholder:text-[#94a3b8] focus:border-[#e5a93c] focus:bg-white focus:outline-none"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
-                      <label htmlFor="postcode" className="block font-mono text-[11px] uppercase tracking-wider text-white/65 mb-2">
+                      <label htmlFor="postcode" className="block font-mono text-[11px] uppercase tracking-wider text-[#334155] mb-2">
                         {t.contact.postcodeLabel}
                       </label>
                       <input
@@ -257,18 +257,18 @@ export function ContactSection() {
                         type="text"
                         required
                         placeholder="e.g. M20 2RN"
-                        className="w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white placeholder:text-white/30 focus:border-[#d4a253] focus:outline-none"
+                        className="w-full rounded-xl border border-[#0a192f]/15 bg-[#f7f5f0] px-4 py-3.5 text-sm text-[#0a192f] placeholder:text-[#94a3b8] focus:border-[#e5a93c] focus:bg-white focus:outline-none"
                       />
                     </div>
                     <div>
-                      <label htmlFor="service" className="block font-mono text-[11px] uppercase tracking-wider text-white/65 mb-2">
+                      <label htmlFor="service" className="block font-mono text-[11px] uppercase tracking-wider text-[#334155] mb-2">
                         {t.contact.serviceLabel}
                       </label>
                       <select
                         id="service"
                         name="service"
                         required
-                        className="w-full rounded-xl border border-white/15 bg-[#121318] px-4 py-3.5 text-sm text-white focus:border-[#d4a253] focus:outline-none"
+                        className="w-full rounded-xl border border-[#0a192f]/15 bg-[#f7f5f0] px-4 py-3.5 text-sm text-[#0a192f] focus:border-[#e5a93c] focus:bg-white focus:outline-none"
                       >
                         {SERVICES.map((s) => (
                           <option key={s.slug} value={s.slug}>
@@ -280,7 +280,7 @@ export function ContactSection() {
                   </div>
 
                   <div>
-                    <label htmlFor="details" className="block font-mono text-[11px] uppercase tracking-wider text-white/65 mb-2">
+                    <label htmlFor="details" className="block font-mono text-[11px] uppercase tracking-wider text-[#334155] mb-2">
                       {t.contact.detailsLabel}
                     </label>
                     <textarea
@@ -288,14 +288,14 @@ export function ContactSection() {
                       name="details"
                       rows={4}
                       placeholder={t.contact.detailsPlaceholder}
-                      className="w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white placeholder:text-white/30 focus:border-[#d4a253] focus:outline-none"
+                      className="w-full rounded-xl border border-[#0a192f]/15 bg-[#f7f5f0] px-4 py-3.5 text-sm text-[#0a192f] placeholder:text-[#94a3b8] focus:border-[#e5a93c] focus:bg-white focus:outline-none"
                     />
                   </div>
 
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#d4a253] via-[#dfac5c] to-[#e27d2d] px-8 py-4 text-sm font-semibold text-[#070709] shadow-lg hover:brightness-110 transition-all cursor-pointer disabled:opacity-60"
+                    className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#0a192f] px-8 py-4 text-sm font-semibold text-[#e5a93c] shadow-lg hover:bg-[#13294b] transition-all cursor-pointer disabled:opacity-60"
                   >
                     {isSubmitting ? (
                       <Loader2 className="h-4 w-4 animate-spin" />

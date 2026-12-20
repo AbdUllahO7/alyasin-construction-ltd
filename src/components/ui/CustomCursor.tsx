@@ -43,8 +43,8 @@ export function CustomCursor() {
       <div
         className={`-translate-x-1/2 -translate-y-1/2 rounded-full border transition-all duration-200 ${
           hovered
-            ? "h-10 w-10 border-[#d4a253] bg-[#d4a253]/15"
-            : "h-5 w-5 border-white/40 bg-transparent"
+            ? "h-10 w-10 border-[#e5a93c] bg-[#e5a93c]/15"
+            : "h-5 w-5 border-[#0a192f]/40 bg-transparent"
         }`}
       />
     </div>

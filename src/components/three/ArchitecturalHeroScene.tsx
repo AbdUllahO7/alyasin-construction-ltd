@@ -21,31 +21,31 @@ function ArchitecturalPavilion() {
         {/* Base plinth */}
         <mesh position={[0, -0.95, 0]} castShadow receiveShadow>
           <boxGeometry args={[3.4, 0.16, 2.4]} />
-          <meshStandardMaterial color="#181920" metalness={0.6} roughness={0.35} />
+          <meshStandardMaterial color="#0a192f" metalness={0.5} roughness={0.35} />
         </mesh>
 
         {/* Gold structural perimeter trim */}
         <mesh position={[0, -0.85, 0]}>
           <boxGeometry args={[3.46, 0.03, 2.46]} />
           <meshStandardMaterial
-            color="#d4a253"
+            color="#e5a93c"
             metalness={0.9}
             roughness={0.2}
-            emissive="#d4a253"
-            emissiveIntensity={0.15}
+            emissive="#e5a93c"
+            emissiveIntensity={0.18}
           />
         </mesh>
 
         {/* Ground floor architectural mass */}
         <mesh position={[-0.45, -0.25, 0.1]}>
           <boxGeometry args={[2.1, 1.2, 1.7]} />
-          <meshStandardMaterial color="#111218" metalness={0.45} roughness={0.4} />
+          <meshStandardMaterial color="#0f2544" metalness={0.4} roughness={0.35} />
         </mesh>
 
         {/* Cantilevered upper floor */}
         <mesh position={[0.35, 0.55, -0.05]}>
           <boxGeometry args={[2.5, 0.85, 1.9]} />
-          <meshStandardMaterial color="#1c1e26" metalness={0.55} roughness={0.3} />
+          <meshStandardMaterial color="#18345e" metalness={0.45} roughness={0.3} />
         </mesh>
 
         {/* Upper floor gold soffit accent */}
@@ -88,7 +88,7 @@ function ArchitecturalPavilion() {
         {/* Blueprint wireframe shell */}
         <mesh position={[0.1, 0.2, 0]}>
           <boxGeometry args={[3.6, 2.3, 2.6]} />
-          <meshBasicMaterial color="#d4a253" wireframe transparent opacity={0.12} />
+          <meshBasicMaterial color="#0a192f" wireframe transparent opacity={0.16} />
         </mesh>
       </group>
     </Float>
