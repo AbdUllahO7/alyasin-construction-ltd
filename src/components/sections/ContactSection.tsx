@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { MapPin, Clock, Send, CheckCircle2, Mail, Loader2 } from "lucide-react";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp, FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -151,6 +151,36 @@ export function ContactSection() {
                   </p>
                   <p className="text-sm font-medium text-[#0a192f]">{COMPANY.hours}</p>
                 </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href={COMPANY.socials.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-white px-4 py-2.5 text-xs font-semibold text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors shadow-sm"
+                >
+                  <FaFacebookF className="h-3.5 w-3.5 text-[#c98a1e]" />
+                  Facebook
+                </a>
+                <a
+                  href={COMPANY.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-white px-4 py-2.5 text-xs font-semibold text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors shadow-sm"
+                >
+                  <FaInstagram className="h-3.5 w-3.5 text-[#c98a1e]" />
+                  Instagram
+                </a>
+                <a
+                  href={COMPANY.socials.tiktok}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-white px-4 py-2.5 text-xs font-semibold text-[#0a192f] hover:border-[#e5a93c] hover:text-[#c98a1e] transition-colors shadow-sm"
+                >
+                  <FaTiktok className="h-3.5 w-3.5 text-[#c98a1e]" />
+                  TikTok
+                </a>
               </div>
             </div>
 

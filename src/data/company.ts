@@ -11,6 +11,13 @@ export const COMPANY = {
   phoneFormatted: "+44 7361 337726",
   whatsappHref: "https://wa.me/447361337726",
   email: "Muhammedalyasin2@gmail.com",
+  website: "https://alyasinbuild.co.uk",
+  handle: "@alyasinbuild",
+  socials: {
+    facebook: "https://www.facebook.com/profile.php?id=61597996163701",
+    instagram: "https://www.instagram.com/alyasinbuild",
+    tiktok: "https://www.tiktok.com/@alyasinbuild",
+  },
   address: {
     street: "Mullacre Rd",
     city: "Manchester",

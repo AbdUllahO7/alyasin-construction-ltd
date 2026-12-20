@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://alyasinconstruction.co.uk/sitemap.xml",
+    sitemap: "https://alyasinbuild.co.uk/sitemap.xml",
   };
 }

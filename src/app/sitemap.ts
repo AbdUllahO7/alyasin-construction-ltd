@@ -3,7 +3,7 @@ import { SERVICES } from "@/data/services";
 import { FEATURED_PROJECTS } from "@/data/media";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://alyasinconstruction.co.uk";
+  const baseUrl = "https://alyasinbuild.co.uk";
   const staticRoutes = [
     "",
     "/about",

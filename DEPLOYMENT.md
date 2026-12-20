@@ -8,10 +8,10 @@
    - **Immutable Media Caching**: `Cache-Control: public, max-age=31536000, immutable` for `/media/*` (AVIF/WebP images, posters, and MP4 reels).
    - **Security Headers**: `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`.
 
-## 2. Connect Custom Domain (`alyasinconstruction.co.uk`)
+## 2. Connect Custom Domain (`alyasinbuild.co.uk`)
 1. In your Vercel project, open **Settings → Domains** and add:
-   - `alyasinconstruction.co.uk`
-   - `www.alyasinconstruction.co.uk`
+   - `alyasinbuild.co.uk`
+   - `www.alyasinbuild.co.uk`
 2. At your UK domain registrar, configure the DNS records:
    - **A Record** (`@`): `76.76.21.21`
    - **CNAME Record** (`www`): `cname.vercel-dns.com`

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { MapPin, Clock, ShieldCheck, ArrowUpRight, Mail, FileDown } from "lucide-react";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp, FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { useLanguage } from "@/components/providers/LanguageProvider";
@@ -90,6 +90,36 @@ export function Footer() {
                   : locale === "fr"
                   ? "Profil PDF"
                   : "Company PDF"}
+              </a>
+            </div>
+
+            <div className="flex items-center gap-2.5 pt-1">
+              <a
+                href={COMPANY.socials.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/80 hover:border-[#e5a93c] hover:text-[#e5a93c] transition-colors"
+              >
+                <FaFacebookF className="h-4 w-4" />
+              </a>
+              <a
+                href={COMPANY.socials.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/80 hover:border-[#e5a93c] hover:text-[#e5a93c] transition-colors"
+              >
+                <FaInstagram className="h-4 w-4" />
+              </a>
+              <a
+                href={COMPANY.socials.tiktok}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/80 hover:border-[#e5a93c] hover:text-[#e5a93c] transition-colors"
+              >
+                <FaTiktok className="h-4 w-4" />
               </a>
             </div>
           </div>

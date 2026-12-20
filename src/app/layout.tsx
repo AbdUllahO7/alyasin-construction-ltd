@@ -39,7 +39,7 @@ const cairo = Cairo({
   weight: ["400", "500", "600", "700"],
 });
 
-const SITE_URL = "https://alyasinconstruction.co.uk";
+const SITE_URL = "https://alyasinbuild.co.uk";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -119,6 +119,11 @@ export default function RootLayout({
       longitude: COMPANY.address.coordinates.lng,
     },
     areaServed: COMPANY.serviceAreas,
+    sameAs: [
+      COMPANY.socials.facebook,
+      COMPANY.socials.instagram,
+      COMPANY.socials.tiktok,
+    ],
     openingHours: "Mo-Sa 07:30-19:00",
     priceRange: "£££",
   };
