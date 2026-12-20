@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { MapPin, Clock, ShieldCheck, ArrowUpRight, Mail, FileDown } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { COMPANY } from "@/data/company";
@@ -52,9 +53,13 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#d4a253] to-[#e27d2d] text-[#070709] font-display font-bold">
-                AC
-              </div>
+              <Image
+                src="/brand/alyasin-logo-mark.png"
+                alt="ALYASIN CONSTRUCTION LTD Logo"
+                width={48}
+                height={42}
+                className="h-11 w-12 rounded-xl object-cover border border-[#e5a93c]/50 shadow-md"
+              />
               <div>
                 <p className="font-display font-bold tracking-[0.16em] text-white">
                   {COMPANY.legalName}

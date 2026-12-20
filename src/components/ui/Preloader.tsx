@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { COMPANY } from "@/data/company";
 
 export function Preloader() {
   const [visible, setVisible] = useState(false);
@@ -30,25 +30,24 @@ export function Preloader() {
           aria-hidden="true"
           className="fixed inset-0 z-[10000] flex flex-col items-center justify-center bg-[#f7f5f0] text-[#0a192f]"
         >
-          <div className="pointer-events-none absolute inset-0 bg-architectural-grid opacity-40" />
+          <div className="pointer-events-none absolute inset-0 bg-architectural-grid opacity-50" />
           <motion.div
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.45 }}
-            className="relative flex flex-col items-center gap-5"
+            className="relative flex flex-col items-center gap-5 px-6"
           >
-            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#e5a93c] to-[#d96b27] text-[#0a192f] font-display text-xl font-extrabold tracking-tighter shadow-[0_10px_40px_rgba(229,169,60,0.4)]">
-              AC
+            <div className="overflow-hidden rounded-2xl border border-[#e5a93c]/50 bg-[#081424] p-4 shadow-[0_20px_50px_rgba(10,25,47,0.2)]">
+              <Image
+                src="/brand/alyasin-logo-full.png"
+                alt="ALYASIN CONSTRUCTION LTD"
+                width={320}
+                height={98}
+                priority
+                className="h-auto w-64 sm:w-80 object-contain"
+              />
             </div>
-            <div className="text-center">
-              <p className="font-display text-2xl sm:text-3xl font-bold tracking-[0.28em] text-[#0a192f]">
-                {COMPANY.brandName}
-              </p>
-              <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.3em] text-[#c98a1e]">
-                Construction Ltd • Manchester
-              </p>
-            </div>
-            <div className="mt-2 h-[2px] w-48 overflow-hidden rounded-full bg-[#0a192f]/10">
+            <div className="mt-1 h-[2px] w-48 overflow-hidden rounded-full bg-[#0a192f]/10">
               <motion.div
                 initial={{ x: "-100%" }}
                 animate={{ x: "0%" }}

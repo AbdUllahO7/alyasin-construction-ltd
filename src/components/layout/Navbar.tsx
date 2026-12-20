@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
@@ -57,9 +58,14 @@ export function Navbar() {
         >
           {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#0a192f] text-[#e5a93c] font-display font-bold text-sm tracking-tighter shadow-md border border-[#e5a93c]/40">
-              AC
-            </div>
+            <Image
+              src="/brand/alyasin-logo-mark.png"
+              alt="ALYASIN CONSTRUCTION LTD Logo"
+              width={44}
+              height={38}
+              priority
+              className="h-9 w-11 rounded-xl object-cover border border-[#e5a93c]/50 shadow-md"
+            />
             <div className="leading-none">
               <span className="block font-display text-sm sm:text-base font-bold tracking-[0.16em] text-[#0a192f] group-hover:text-[#c98a1e] transition-colors">
                 {COMPANY.brandName}
