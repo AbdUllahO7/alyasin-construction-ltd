@@ -51,34 +51,34 @@ export function Navbar() {
         <nav
           aria-label="Primary Navigation"
           className={cn(
-            "flex items-center justify-between rounded-full px-5 py-3 transition-all duration-500",
+            "flex items-center justify-between gap-3 rounded-full px-4 sm:px-5 py-2.5 transition-all duration-500",
             scrolled
               ? "bg-white/90 backdrop-blur-xl border border-[#0a192f]/10 shadow-[0_14px_40px_rgba(10,25,47,0.1)]"
               : "bg-white/75 backdrop-blur-md border border-[#0a192f]/10 shadow-sm"
           )}
         >
           {/* Brand Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href="/" className="flex items-center gap-2.5 group shrink-0">
             <Image
               src="/brand/alyasin-logo-mark.png"
               alt="ALYASIN CONSTRUCTION LTD Logo"
               width={44}
               height={38}
               priority
-              className="h-9 w-11 rounded-xl object-cover border border-[#e5a93c]/50 shadow-md"
+              className="h-9 w-10 rounded-xl object-cover border border-[#e5a93c]/50 shadow-md shrink-0"
             />
-            <div className="leading-none">
-              <span className="block font-display text-sm sm:text-base font-bold tracking-[0.16em] text-[#0a192f] group-hover:text-[#c98a1e] transition-colors">
+            <div className="leading-none whitespace-nowrap">
+              <span className="block font-display text-sm font-bold tracking-[0.14em] text-[#0a192f] group-hover:text-[#c98a1e] transition-colors">
                 {COMPANY.brandName}
               </span>
-              <span className="block font-mono text-[9px] tracking-[0.2em] text-[#475569] uppercase">
+              <span className="block font-mono text-[8.5px] tracking-[0.16em] text-[#475569] uppercase">
                 Construction Ltd
               </span>
             </div>
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden lg:flex items-center gap-1">
+          <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
             {navLinks.map((item) => {
               const active =
                 item.href === "/"
@@ -89,7 +89,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-3 py-2 text-xs font-semibold tracking-wider uppercase transition-colors",
+                    "relative whitespace-nowrap shrink-0 px-2.5 xl:px-3 py-2 text-[11px] xl:text-xs font-semibold tracking-wide uppercase transition-colors",
                     active ? "text-[#c98a1e]" : "text-[#0a192f]/75 hover:text-[#0a192f]"
                   )}
                 >
@@ -97,7 +97,7 @@ export function Navbar() {
                   {active && (
                     <motion.span
                       layoutId="nav-pill"
-                      className="absolute inset-x-3 -bottom-0.5 h-[2px] rounded-full bg-[#e5a93c]"
+                      className="absolute inset-x-2.5 -bottom-0.5 h-[2px] rounded-full bg-[#e5a93c]"
                     />
                   )}
                 </Link>
@@ -106,25 +106,26 @@ export function Navbar() {
           </div>
 
           {/* Right Actions */}
-          <div className="flex items-center gap-2.5">
-            <LanguageSwitcher className="hidden sm:inline-flex" />
+          <div className="flex items-center gap-2 shrink-0">
+            <LanguageSwitcher className="hidden sm:inline-flex shrink-0" />
 
             <a
               href={COMPANY.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden xl:inline-flex items-center gap-2 rounded-full border border-[#0a192f]/15 bg-[#0a192f]/[0.04] px-3.5 py-2 text-xs font-mono text-[#0a192f] hover:border-[#25D366] hover:text-[#15803d] transition-colors"
+              aria-label="WhatsApp"
+              className="hidden xl:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-full border border-[#0a192f]/15 bg-[#0a192f]/[0.04] px-3 py-2 text-xs font-mono text-[#0a192f] hover:border-[#25D366] hover:text-[#15803d] transition-colors"
             >
-              <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
-              <span>WhatsApp</span>
+              <FaWhatsapp className="h-4 w-4 text-[#25D366] shrink-0" />
+              <span className="hidden 2xl:inline">WhatsApp</span>
             </a>
 
             <Link
               href="/contact"
-              className="hidden md:inline-flex items-center gap-1.5 rounded-full bg-[#0a192f] px-4 py-2 text-xs font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-all shadow-sm"
+              className="hidden md:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-full bg-[#0a192f] px-4 py-2 text-xs font-semibold text-[#e5a93c] hover:bg-[#13294b] transition-all shadow-sm"
             >
               {t.nav.getQuote}
-              <ArrowUpRight className="h-3.5 w-3.5" />
+              <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
             </Link>
 
             <button
