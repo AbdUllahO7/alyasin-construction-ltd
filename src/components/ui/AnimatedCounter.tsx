@@ -38,7 +38,7 @@ export function AnimatedCounter({
   }, [inView, value, duration]);
 
   return (
-    <span ref={ref}>
+    <span ref={ref} dir="ltr" className="inline-block tabular-nums font-sans">
       {display}
       {suffix}
     </span>
