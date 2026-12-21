@@ -65,7 +65,7 @@ export function Footer() {
                   {COMPANY.legalName}
                 </p>
                 <p className="font-mono text-[10px] tracking-widest text-[#d4a253]">
-                  CO. NO. {COMPANY.companyNumber}
+                  MANCHESTER • UNITED KINGDOM
                 </p>
               </div>
             </div>
@@ -197,7 +197,7 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/45">
           <p>
-            © {new Date().getFullYear()} {COMPANY.legalName} (Company No. {COMPANY.companyNumber}).{" "}
+            © {new Date().getFullYear()} {COMPANY.legalName}.{" "}
             {t.footer.rights}
           </p>
           <div className="flex items-center gap-6">

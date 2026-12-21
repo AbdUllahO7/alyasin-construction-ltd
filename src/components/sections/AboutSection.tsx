@@ -5,7 +5,6 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import { ArrowUpRight, CheckCircle2, Building, FileDown } from "lucide-react";
-import { COMPANY } from "@/data/company";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 
 const BlueprintStructureScene = dynamic(
@@ -70,7 +69,7 @@ export function AboutSection() {
                     {t.about.regLabel}
                   </p>
                   <p className="font-display text-sm font-bold">
-                    No. {COMPANY.companyNumber}
+                    ALYASIN LTD
                   </p>
                   <p className="text-[11px] text-white/60 mt-0.5">
                     {t.about.regSub}

@@ -9,10 +9,9 @@ import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "About Company & UK Registration",
-  description: `${COMPANY.legalName} (Companies House No. ${COMPANY.companyNumber}) — Registered UK residential & commercial construction specialists based at Mullacre Rd, Manchester M22 8DA.`,
+  description: `${COMPANY.legalName} — Registered UK residential & commercial construction specialists based at Mullacre Rd, Manchester M22 8DA.`,
   path: "/about",
   keywords: [
-    "Companies House 17464761",
     "registered builders Manchester",
     "construction company M22 8DA",
   ],
@@ -23,7 +22,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         pageKey="about"
-        eyebrow={`Registered UK Practice • Co. No. ${COMPANY.companyNumber}`}
+        eyebrow="Registered UK Practice • Manchester"
         title={`About ${COMPANY.legalName}`}
         description={COMPANY.story.lead}
         breadcrumb="About"

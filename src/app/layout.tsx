@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: `%s | ${COMPANY.legalName}`,
   },
   description:
-    "Premier Manchester & North West UK residential and commercial renovation specialists. House extensions, loft conversions, kitchens, bathrooms, roofing, plastering & commercial fit-outs. Company No. 17464761.",
+    "Premier Manchester & North West UK residential and commercial renovation specialists. House extensions, loft conversions, kitchens, bathrooms, roofing, plastering & commercial fit-outs.",
   keywords: [
     "Alyasin Construction Ltd",
     "Manchester construction company",
@@ -87,7 +87,6 @@ export default function RootLayout({
         name: COMPANY.legalName,
         legalName: COMPANY.legalName,
         alternateName: "alyasinbuild",
-        taxID: COMPANY.companyNumber,
         url: SITE_URL,
         logo: `${SITE_URL}/brand/alyasin-logo-mark.png`,
         email: COMPANY.email,

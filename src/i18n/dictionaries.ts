@@ -156,7 +156,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       callPrefix: "Call",
     },
     hero: {
-      badge: "MANCHESTER M22 8DA • UK CO. NO. 17464761",
+      badge: "MANCHESTER M22 8DA • UNITED KINGDOM",
       titleStart: "Architectural ",
       titleHighlight: "Renovation",
       titleEnd: " & Bespoke Construction.",
@@ -177,7 +177,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       eyebrow: "About ALYASIN",
       headline: "Precision Engineering Meets Architectural Craftsmanship.",
       lead: "ALYASIN CONSTRUCTION LTD is a premier Manchester-based residential and commercial construction practice delivering structural integrity, refined finishes, and turnkey project management across Greater Manchester and the North West.",
-      body: "Incorporated under the Companies Act 2006 (Company No. 17464761), our practice unites master tradespeople, structural engineers, and interior finishing specialists under one accountable roof.",
+      body: "Incorporated under the Companies Act 2006 in England and Wales, our practice unites master tradespeople, structural engineers, and interior finishing specialists under one accountable roof.",
       missionLabel: "Our Mission",
       mission:
         "To transform residential and commercial properties across the UK through transparent engineering, uncompromising material quality, and architectural finishes built to endure for decades.",
@@ -301,7 +301,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           title: "Companies House Registered & Insured",
           description:
-            "Fully registered UK Private Limited Company (No. 17464761) with comprehensive public liability and structural workmanship cover.",
+            "Fully registered UK Private Limited Company with comprehensive public liability and structural workmanship cover.",
         },
         {
           title: "10-Year Structural Guarantee",
@@ -401,7 +401,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "Are you a registered and insured UK construction company?",
           answer:
-            "Yes. ALYASIN CONSTRUCTION LTD is incorporated in England and Wales (Companies House No. 17464761) and carries full public liability insurance, employer's liability cover, and a 10-year structural workmanship guarantee.",
+            "Yes. ALYASIN CONSTRUCTION LTD is incorporated in England and Wales and carries full public liability insurance, employer's liability cover, and a 10-year structural workmanship guarantee.",
         },
         {
           question: "Do you handle structural steelwork (RSJs) and Building Control sign-off?",
@@ -475,7 +475,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       callPrefix: "Anrufen",
     },
     hero: {
-      badge: "MANCHESTER M22 8DA • UK FIRMEN-NR. 17464761",
+      badge: "MANCHESTER M22 8DA • VEREINIGTES KÖNIGREICH",
       titleStart: "Architektonische ",
       titleHighlight: "Sanierung",
       titleEnd: " & Maßgeschneiderter Bau.",
@@ -496,7 +496,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       eyebrow: "Über ALYASIN",
       headline: "Präzisionsingenieurwesen trifft Baukunst.",
       lead: "ALYASIN CONSTRUCTION LTD ist ein führendes Bau- und Sanierungsunternehmen in Manchester für statische Bauqualität, edle Oberflächen und schlüsselfertige Projektsteuerung im Nordwesten Englands.",
-      body: "Eingetragen nach dem UK Companies Act 2006 (Nr. 17464761) vereint unser Unternehmen Meisterbetriebe, Statiker und Ausbauspezialisten unter einem Dach.",
+      body: "Eingetragen nach dem UK Companies Act 2006 vereint unser Unternehmen Meisterbetriebe, Statiker und Ausbauspezialisten unter einem Dach.",
       missionLabel: "Unsere Mission",
       mission:
         "Wohn- und Gewerbeimmobilien in Großbritannien durch transparente Ingenieurskunst, kompromisslose Materialqualität und langlebige Architektur zu veredeln.",
@@ -620,7 +620,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           title: "Registriert & Vollversichert (UK)",
           description:
-            "Eingetragene britische Kapitalgesellschaft (Nr. 17464761) mit umfassender Betriebs- und Bauhaftpflichtversicherung.",
+            "Eingetragene britische Kapitalgesellschaft mit umfassender Betriebs- und Bauhaftpflichtversicherung.",
         },
         {
           title: "10 Jahre Strukturgarantie",
@@ -720,7 +720,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "Sind Sie ein registriertes und versichertes Bauunternehmen?",
           answer:
-            "Ja. ALYASIN CONSTRUCTION LTD ist im Handelsregister für England und Wales eingetragen (Nr. 17464761) und verfügt über vollen Versicherungsschutz sowie 10 Jahre Strukturgarantie.",
+            "Ja. ALYASIN CONSTRUCTION LTD ist im Handelsregister für England und Wales eingetragen und verfügt über vollen Versicherungsschutz sowie 10 Jahre Strukturgarantie.",
         },
         {
           question: "Übernehmen Sie Stahlträger-Einbauten (RSJ) und behördliche Abnahmen?",
@@ -793,7 +793,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       callPrefix: "Appeler",
     },
     hero: {
-      badge: "MANCHESTER M22 8DA • ENREGISTRÉE UK N° 17464761",
+      badge: "MANCHESTER M22 8DA • ROYAUME-UNI",
       titleStart: "Rénovation ",
       titleHighlight: "Architecturale",
       titleEnd: " & Construction Sur Mesure.",
@@ -814,7 +814,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       eyebrow: "À propos d'ALYASIN",
       headline: "L'Ingénierie de Précision Rencontre l'Artisanat.",
       lead: "ALYASIN CONSTRUCTION LTD est une entreprise générale du bâtiment basée à Manchester, reconnue pour sa rigueur structurelle, ses finitions d'exception et sa gestion clé en main dans le Nord-Ouest de l'Angleterre.",
-      body: "Immatriculée sous le Companies Act 2006 (N° 17464761), notre société réunit maîtres artisans, ingénieurs structure et spécialistes des finitions intérieures sous une direction unique.",
+      body: "Immatriculée sous le Companies Act 2006, notre société réunit maîtres artisans, ingénieurs structure et spécialistes des finitions intérieures sous une direction unique.",
       missionLabel: "Notre Mission",
       mission:
         "Transformer les biens résidentiels et commerciaux au Royaume-Uni grâce à une ingénierie transparente, des matériaux irréprochables et des finitions architecturales durables.",
@@ -938,7 +938,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           title: "Société Enregistrée & Assurée (UK)",
           description:
-            "Société britannique immatriculée (N° 17464761) avec assurance responsabilité civile et décennale complète.",
+            "Société britannique immatriculée avec assurance responsabilité civile et décennale complète.",
         },
         {
           title: "Garantie Structurelle 10 Ans",
@@ -1038,7 +1038,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "Êtes-vous une entreprise enregistrée et assurée au Royaume-Uni ?",
           answer:
-            "Oui. ALYASIN CONSTRUCTION LTD est immatriculée en Angleterre et au Pays de Galles (Companies House N° 17464761) avec assurance complète et garantie structurelle de 10 ans.",
+            "Oui. ALYASIN CONSTRUCTION LTD est immatriculée en Angleterre et au Pays de Galles avec assurance complète et garantie structurelle de 10 ans.",
         },
         {
           question: "Gérez-vous la pose de poutres acier (RSJ) et le Building Control ?",
@@ -1111,7 +1111,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       callPrefix: "اتصل",
     },
     hero: {
-      badge: "مانشستر M22 8DA • شركة مسجلة في بريطانيا رقم 17464761",
+      badge: "مانشستر M22 8DA • شركة مسجلة في بريطانيا  ",
       titleStart: "تجديد ",
       titleHighlight: "معماري",
       titleEnd: " وبناء فاخر حسب الطلب.",
@@ -1132,7 +1132,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       eyebrow: "عن شركة الياسين",
       headline: "هندسة دقيقة تلتقي بالحرفية المعمارية.",
       lead: "شركة ALYASIN CONSTRUCTION LTD هي شركة مقاولات وتجديد رائدة في مانشستر، متخصصة في المتانة الإنشائية، التشطيبات الراقية، وإدارة المشاريع بنظام تسليم المفتاح في شمال غرب إنجلترا.",
-      body: "مسجلة بموجب قانون الشركات البريطاني 2006 (رقم 17464761)، وتجمع شركتنا نخبة من الحرفيين والمهندسين الإنشائيين وخبراء التشطيب الداخلي تحت سقف واحد.",
+      body: "مسجلة بموجب قانون الشركات البريطاني 2006 في إنجلترا وويلز، وتجمع شركتنا نخبة من الحرفيين والمهندسين الإنشائيين وخبراء التشطيب الداخلي تحت سقف واحد.",
       missionLabel: "رسالتنا",
       mission:
         "تحويل العقارات السكنية والتجارية في المملكة المتحدة عبر هندسة شفافة، جودة مواد لا تقبل المساومة، وتشطيبات معمارية تدوم لعقود.",
@@ -1256,7 +1256,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           title: "شركة مسجلة ومؤمنة في بريطانيا",
           description:
-            "شركة محدودة مسجلة رسمياً في سجل الشركات البريطاني (رقم 17464761) مع تأمين مسؤولية شامل.",
+            "شركة محدودة مسجلة رسمياً في سجل الشركات البريطاني مع تأمين مسؤولية شامل.",
         },
         {
           title: "ضمان إنشائي لمدة 10 سنوات",
@@ -1356,7 +1356,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
         {
           question: "هل أنتم شركة بناء مسجلة ومؤمنة في المملكة المتحدة؟",
           answer:
-            "نعم، شركة ALYASIN CONSTRUCTION LTD مسجلة رسمياً في إنجلترا وويلز (رقم 17464761) وتحمل تأمين مسؤولية عامة وتأمين عمال وضماناً إنشائياً لمدة 10 سنوات.",
+            "نعم، شركة ALYASIN CONSTRUCTION LTD مسجلة رسمياً في إنجلترا وويلز وتحمل تأمين مسؤولية عامة وتأمين عمال وضماناً إنشائياً لمدة 10 سنوات.",
         },
         {
           question: "هل تتولون تركيب الجسور الحديدية (RSJ) وموافقات Building Control؟",

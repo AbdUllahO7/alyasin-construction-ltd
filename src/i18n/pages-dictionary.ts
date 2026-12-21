@@ -62,7 +62,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     },
     pages: {
       about: {
-        eyebrow: "Registered UK Practice • Co. No. 17464761",
+        eyebrow: "Registered UK Practice • Manchester",
         title: "About ALYASIN CONSTRUCTION LTD",
         description:
           "Premier Manchester-based residential and commercial construction practice delivering structural integrity, refined finishes, and turnkey project management.",
@@ -156,7 +156,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Data Controller Information",
-        body: "This website is operated by ALYASIN CONSTRUCTION LTD, a private limited company registered in England and Wales under Company Number 17464761, with registered office at Mullacre Rd, Manchester M22 8DA, United Kingdom. Email: Muhammedalyasin2@gmail.com.",
+        body: "This website is operated by ALYASIN CONSTRUCTION LTD, a private limited company registered in England and Wales, with registered office at Mullacre Rd, Manchester M22 8DA, United Kingdom. Email: Muhammedalyasin2@gmail.com.",
       },
       {
         heading: "2. Information We Collect",
@@ -174,7 +174,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     termsSections: [
       {
         heading: "1. Company Status",
-        body: "All works are contracted with ALYASIN CONSTRUCTION LTD (Company Number 17464761, incorporated in England and Wales at Companies House, Cardiff). Registered office: Mullacre Rd, Manchester M22 8DA.",
+        body: "All works are contracted with ALYASIN CONSTRUCTION LTD (incorporated in England and Wales at Companies House, Cardiff). Registered office: Mullacre Rd, Manchester M22 8DA.",
       },
       {
         heading: "2. Quotations & Scope of Works",
@@ -203,7 +203,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     },
     pages: {
       about: {
-        eyebrow: "Registriertes UK-Unternehmen • Nr. 17464761",
+        eyebrow: "Registriertes UK-Unternehmen • Manchester",
         title: "Über ALYASIN CONSTRUCTION LTD",
         description:
           "Führendes Bau- und Sanierungsunternehmen in Manchester für statische Bauqualität, edle Oberflächen und schlüsselfertige Projektsteuerung.",
@@ -297,7 +297,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Verantwortliche Stelle",
-        body: "Diese Website wird von ALYASIN CONSTRUCTION LTD betrieben (Company No. 17464761, eingetragen in England und Wales, Mullacre Rd, Manchester M22 8DA, UK. E-Mail: Muhammedalyasin2@gmail.com).",
+        body: "Diese Website wird von ALYASIN CONSTRUCTION LTD betrieben (eingetragen in England und Wales, Mullacre Rd, Manchester M22 8DA, UK. E-Mail: Muhammedalyasin2@gmail.com).",
       },
       {
         heading: "2. Erhobene Daten",
@@ -315,7 +315,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     termsSections: [
       {
         heading: "1. Unternehmensstatus",
-        body: "Alle Verträge werden mit ALYASIN CONSTRUCTION LTD (Company No. 17464761, Companies House Cardiff, Sitz Mullacre Rd, Manchester M22 8DA) geschlossen.",
+        body: "Alle Verträge werden mit ALYASIN CONSTRUCTION LTD (Companies House Cardiff, Sitz Mullacre Rd, Manchester M22 8DA) geschlossen.",
       },
       {
         heading: "2. Angebote & Leistungsumfang",
@@ -344,7 +344,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     },
     pages: {
       about: {
-        eyebrow: "Société Enregistrée UK • N° 17464761",
+        eyebrow: "Société Enregistrée UK • Manchester",
         title: "À propos d'ALYASIN CONSTRUCTION LTD",
         description:
           "Entreprise générale du bâtiment à Manchester spécialisée en gros œuvre, finitions haut de gamme et gestion clé en main.",
@@ -438,7 +438,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. Responsable du Traitement",
-        body: "Ce site est exploité par ALYASIN CONSTRUCTION LTD (N° 17464761, enregistrée en Angleterre et au Pays de Galles, Mullacre Rd, Manchester M22 8DA, UK. E-Mail : Muhammedalyasin2@gmail.com).",
+        body: "Ce site est exploité par ALYASIN CONSTRUCTION LTD (enregistrée en Angleterre et au Pays de Galles, Mullacre Rd, Manchester M22 8DA, UK. E-Mail : Muhammedalyasin2@gmail.com).",
       },
       {
         heading: "2. Données Collectées",
@@ -456,7 +456,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     termsSections: [
       {
         heading: "1. Statut de l'Entreprise",
-        body: "Tous les travaux sont contractés avec ALYASIN CONSTRUCTION LTD (N° 17464761, Companies House Cardiff, Mullacre Rd, Manchester M22 8DA).",
+        body: "Tous les travaux sont contractés avec ALYASIN CONSTRUCTION LTD (Companies House Cardiff, Mullacre Rd, Manchester M22 8DA).",
       },
       {
         heading: "2. Devis & Périmètre des Travaux",
@@ -485,7 +485,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     },
     pages: {
       about: {
-        eyebrow: "شركة بريطانية مسجلة • رقم 17464761",
+        eyebrow: "شركة بريطانية مسجلة • مانشستر",
         title: "عن شركة ALYASIN CONSTRUCTION LTD",
         description:
           "شركة مقاولات وتجديد رائدة في مانشستر متخصصة في المتانة الإنشائية والتشطيبات الراقية وإدارة المشاريع بنظام تسليم المفتاح.",
@@ -579,7 +579,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     privacySections: [
       {
         heading: "1. بيانات مسؤول معالجة البيانات",
-        body: "يُدار هذا الموقع بواسطة شركة ALYASIN CONSTRUCTION LTD، شركة محدودة مسجلة في إنجلترا وويلز برقم 17464761، ومقرها المسجل في Mullacre Rd, Manchester M22 8DA, United Kingdom. البريد: Muhammedalyasin2@gmail.com.",
+        body: "يُدار هذا الموقع بواسطة شركة ALYASIN CONSTRUCTION LTD، شركة محدودة مسجلة في إنجلترا وويلز، ومقرها المسجل في Mullacre Rd, Manchester M22 8DA, United Kingdom. البريد: Muhammedalyasin2@gmail.com.",
       },
       {
         heading: "2. المعلومات التي نجمعها",
@@ -597,7 +597,7 @@ export const PAGES_DICTIONARIES: Record<Locale, PagesDictionary> = {
     termsSections: [
       {
         heading: "1. الوضع القانوني للشركة",
-        body: "تُبرم جميع العقود مع شركة ALYASIN CONSTRUCTION LTD (رقم الشركة 17464761، المسجلة في سجل الشركات بكارديف، والمقر الرئيسي Mullacre Rd, Manchester M22 8DA).",
+        body: "تُبرم جميع العقود مع شركة ALYASIN CONSTRUCTION LTD (المسجلة في سجل الشركات بكارديف، والمقر الرئيسي Mullacre Rd, Manchester M22 8DA).",
       },
       {
         heading: "2. عروض الأسعار ونطاق العمل",

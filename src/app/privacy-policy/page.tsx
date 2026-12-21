@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy (UK GDPR)",
-  description: `UK GDPR Privacy Policy for ${COMPANY.legalName} (Company No. ${COMPANY.companyNumber}).`,
+  description: `UK GDPR Privacy Policy for ${COMPANY.legalName}.`,
   path: "/privacy-policy",
 });
 

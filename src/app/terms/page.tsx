@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Terms & Conditions",
-  description: `Standard Terms and Conditions of Business for ${COMPANY.legalName} (Company No. ${COMPANY.companyNumber}).`,
+  description: `Standard Terms and Conditions of Business for ${COMPANY.legalName}.`,
   path: "/terms",
 });
 

@@ -17,7 +17,7 @@ import { COMPANY } from "@/data/company";
 export const metadata: Metadata = buildPageMetadata({
   title: `${COMPANY.legalName} | Luxury Construction & Property Renovation Manchester`,
   description:
-    "Premier Manchester & Cheshire residential and commercial construction specialists. House extensions, loft conversions, complete house renovations, kitchens, bathrooms, roofing & fit-outs. Company No. 17464761.",
+    "Premier Manchester & Cheshire residential and commercial construction specialists. House extensions, loft conversions, complete house renovations, kitchens, bathrooms, roofing & fit-outs.",
   path: "/",
   keywords: [
     "loft conversions Manchester",

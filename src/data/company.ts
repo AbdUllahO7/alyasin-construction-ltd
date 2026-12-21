@@ -2,8 +2,6 @@ export const COMPANY = {
   legalName: "ALYASIN CONSTRUCTION LTD",
   brandName: "ALYASIN",
   tagline: "Architectural Renovation & Bespoke Construction",
-  companyNumber: "17464761",
-  incorporationDate: "17 September 2026",
   jurisdiction: "England and Wales",
   registrar: "Companies House, Cardiff",
   phone: "07361337726",
@@ -40,7 +38,7 @@ export const COMPANY = {
   story: {
     headline: "Precision Engineering Meets Architectural Craftsmanship.",
     lead: "ALYASIN CONSTRUCTION LTD is a premier Manchester-based residential and commercial construction practice delivering structural integrity, refined finishes, and turnkey project management across Greater Manchester and the North West.",
-    body: "Incorporated under the Companies Act 2006 (Company No. 17464761), our practice unites master tradespeople, structural engineers, and interior finishing specialists under one accountable roof. From complex load-bearing RSJ steel installations and double-storey extensions to bespoke media walls, breathable roofing systems, and commercial fit-outs, every square metre is executed to British Standards and Building Regulations.",
+    body: "Incorporated under the Companies Act 2006 in England and Wales, our practice unites master tradespeople, structural engineers, and interior finishing specialists under one accountable roof. From complex load-bearing RSJ steel installations and double-storey extensions to bespoke media walls, breathable roofing systems, and commercial fit-outs, every square metre is executed to British Standards and Building Regulations.",
     mission:
       "To transform residential and commercial properties across the UK through transparent engineering, uncompromising material quality, and architectural finishes built to endure for decades.",
     vision:
@@ -57,7 +55,7 @@ export const COMPANY = {
       step: "01",
       title: "Companies House Registered & Insured",
       description:
-        "Fully registered UK Private Limited Company (No. 17464761) with comprehensive public liability and structural workmanship cover.",
+        "Fully registered UK Private Limited Company with comprehensive public liability and structural workmanship cover.",
     },
     {
       step: "02",
@@ -170,7 +168,7 @@ export const COMPANY = {
     {
       question: "Are you a registered and insured UK construction company?",
       answer:
-        "Yes. ALYASIN CONSTRUCTION LTD is incorporated in England and Wales (Companies House No. 17464761) and carries full public liability insurance, employer's liability cover, and a 10-year structural workmanship guarantee.",
+        "Yes. ALYASIN CONSTRUCTION LTD is incorporated in England and Wales and carries full public liability insurance, employer's liability cover, and a 10-year structural workmanship guarantee.",
     },
     {
       question: "Do you handle structural steelwork (RSJs) and Building Control sign-off?",
